@@ -2,7 +2,7 @@
 
 # Babel Forge: roadmap
 
-What comes after 0.4. Each update has one big theme and a handful of things you will notice in play.
+What comes after 0.5. Each update has one big theme and a handful of things you will notice in play.
 
 This is a plan, not a promise. Things may move between versions, change shape or be dropped if they do not play well. There are no dates.
 
@@ -12,7 +12,8 @@ This is a plan, not a promise. Things may move between versions, change shape or
 | 0.2 | Legacy of Babylon | **released**: tiers with their own light, 45 sets, runes, gems, the Firmament, tower cards, nine events |
 | 0.3 | Second language | **released**: English, the Depths of the Hearth, the Firmament as a tree, runes and gems at the blacksmith |
 | 0.4 | Guardians of the tiers | **released**: guardians of rare finds, 40 new attacks in the Hearth, a new Firmament, new blessings, the minimap |
-| 0.5 | Trials | runs with set rules and rewards of their own |
+| 0.5 | Gems and cards | **released**: gems with two to four properties, cards and frames in the style of the game, a plate on the title screen |
+| 0.6 | Trials | runs with set rules and rewards of their own |
 
 ## 0.2: Legacy of Babylon (released)
 
@@ -26,7 +27,11 @@ The details are on the [mod page](README.md#new-in-03).
 
 The details are on the [mod page](README.md#new-in-04).
 
-## 0.5: Trials
+## 0.5: Gems and cards (released)
+
+The details are on the [mod page](README.md#new-in-05).
+
+## 0.6: Trials
 
 - **Runs with set rules**: fixed modifiers and a starting hand of cards.
 - A reward for the first clear, and personal bests in the Journal.

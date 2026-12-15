@@ -10,7 +10,7 @@ It still plays like the tower you know: same heroes, same floors, same crowds, j
 
 > **The mod speaks English and Russian** and follows the language of the game. Some screenshots below were taken in Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 0.4</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 0.5</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Babel Forge |
 |---|---|---|
@@ -18,7 +18,7 @@ It still plays like the tower you know: same heroes, same floors, same crowds, j
 | Set items | none | 405 items in 45 sets |
 | Legendary properties | the game's own | 74 more |
 | Runes | 24 | 60 more, and 68 runewords |
-| Gems | 7 kinds | 50 more, five qualities each |
+| Gems | 7 kinds | 50 more, with 5 qualities and 2 to 4 properties |
 | Hero tree | the Soul Hearth | plus 40 new attacks in the Hearth itself, a constellation and 200 stars of the Firmament |
 | Level-up choice | skills | plus 130 tower cards |
 | Events during a run | none | 15, and guardians that protect rare finds |
@@ -28,11 +28,54 @@ It still plays like the tower you know: same heroes, same floors, same crowds, j
 
 ## Contents
 
+- [New in 0.5](#new-in-05): gems with several properties, cards like the game's own, a plate on the title screen
 - [New in 0.4](#new-in-04): tier guardians, new attacks for every hero, the minimap, new blessings
 - [New in 0.3](#new-in-03): English, the Depths of the Hearth, the Firmament as a tree, runes and gems at the blacksmith
 - [New in 0.2: Legacy of Babylon](#new-in-02-legacy-of-babylon): tiers with their own light, sets, runes, gems, the Firmament, cards, nine new events
 - [Everything else the mod adds](#everything-else-the-mod-adds): the forge, new legendaries, houses, modifiers, evolutions, feats, comfort
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
+
+## New in 0.5
+
+Version 0.5 is about gems and about looks. Gems now carry several properties, and the mod's cards and windows look like they were drawn together with the game.
+
+<img src="images/h-rolls.png" alt="Gems with rolls" width="100%">
+
+Every gem has two to four properties, and each property rolls a number of its own. The card shows how low and how high it can go, and a perfect roll gets a star.
+
+| Rarity | Properties | For example | Chipped | Royal |
+|---|---|---|---|---|
+| Common | 2 | Ningal's Ruby Shard | +1.8% life, +2% life recovery | +7.2%, +8% |
+| Uncommon | 2 | Bloodstone | +5.5% crit damage, +3.5% damage to bleeding enemies | +22%, +14% |
+| Rare | 3 | Crown of the Elite | +18% damage to elites, +2.5% chance of magic items, +5.5% crit power to elites | +72%, +10%, +22% |
+| Rarest | 4 | Titan's Blood | +10% to all damage, +0.9% life, +2.5% damage to nearby enemies, +2.5% crit damage | +40%, +3.6%, +10%, +10% |
+
+These are middling numbers: on your gem each one can be a fifth lower or a quarter higher.
+
+- Three gems of the same kind and quality merge into a better one, and it keeps the best roll of each property.
+- Cutting a gem for Sparks raises its quality and leaves its lucky rolls alone.
+- Gems from older versions are safe. Your stock gets its rolls on the first start, never lower than what you had.
+
+<img src="images/gem-icons.png" alt="All 50 gems" width="100%">
+
+<img src="images/h-cards-look.png" alt="Cards like the game's own" width="100%">
+
+Runes, gems, runewords, Hearth nodes and Firmament stars now have cards in the style of the game: a stone frame, a colour for each rarity, one property per line.
+
+<img src="images/gem-rune-cards.png" alt="Gem and rune cards in the bag" width="100%">
+
+- **Rune cards** list the words that need the rune. Words you already have the runes for are marked with a star.
+- **Node and star cards** show what each level gives, what it costs and which button does what.
+- **The pictures** of all gems and runes are twice as large, with a bold dark outline, and the bag no longer squeezes them.
+- The mod window and the pop-up messages got the same frame.
+
+<img src="images/node-card.png" alt="A node card in the Soul Hearth" width="100%">
+
+<img src="images/h-badge.png" alt="On the title screen" width="100%">
+
+There is now a plate under the main menu with the name of the mod and the installed version. Click it to open this page, so checking for an update takes one click from the game.
+
+<img src="images/title-badge.png" alt="The mod plate on the title screen" width="100%">
 
 ## New in 0.4
 
@@ -217,7 +260,7 @@ Two or more runes make a **runeword**, which goes onto a legendary item. There a
 
 <img src="images/h-gems.png" alt="Fifty gems" width="100%">
 
-50 gems, five qualities each. Three of a kind turn into a better one, and a single gem can be cut for Sparks. They go into legendary items, come out for free, and an item broken down in the forge gives its gems back.
+50 gems, each with five qualities and [two to four properties](#new-in-05). Three of a kind turn into a better one, and a single gem can be cut for Sparks. They go into legendary items, come out for free, and an item broken down in the forge gives its gems back.
 
 <img src="images/gem-icons.png" alt="All 50 gems" width="100%">
 
