@@ -36,41 +36,124 @@ It still plays like the tower you know: same heroes, same floors, same crowds, j
 
 ## New in 0.4
 
-**Tier guardians.** An especially rare find may be sealed. You see the item at once, but you cannot pick it up until you beat its guardian, and you have 90 seconds for that. There are six of them, named after the old gods of fire, ice, storm, mire, curses and gates, and each fights in its own way: rings of fire, fans of ice spears, wandering lightning, pools of rotten water. At two thirds and at one third of its health a guardian shields itself for two seconds. Beat it and you get the item, Sparks, runes and gems, and sometimes the item goes up a tier. If you run out of time the item is still yours, one tier lower. 8 new runewords and 8 new cards are made for this hunt.
+Version 0.4 is about the fight. The rarest loot now has someone standing in front of it, every hero gets attacks of their own, and the minimap shows you where to run.
 
-<img src="images/guardian.png" alt="Fighting Shahan, the Guardian of Ice" width="100%">
+<img src="images/h-guardians.png" alt="Tier guardians" width="100%">
 
-**New attacks in the Soul Hearth.** The new branches used to give plain bonuses. Now each one is a technique of the hero: the Warrior puts down an anvil that hurls red-hot ingots, the Wizard calls a storm cloud, the Hunter sends out a falcon, the Fighter strikes with a palm from the sky, and the bear spirit fights for the Skullcrusher. Small nodes teach the technique, notables add ways to set it off, keystones change it completely. 40 techniques in all, 8 for each hero.
+An especially rare find may be sealed. You see the item at once, but you cannot pick it up until you beat its guardian, and you have 90 seconds for that.
+
+<img src="images/guardian-icons.png" alt="Masks of the six guardians" width="100%">
+
+| Guardian | How it fights |
+|---|---|
+| **Girra**, Guardian of the Forge | throws rings of fire and brings down heat underfoot |
+| **Shahan**, Guardian of Ice | strikes with a fan of ice spears and leaves freezing circles |
+| **Ramman**, Guardian of the Storm | releases wandering lightning and strikes the ground with bolts |
+| **Kulitta**, Guardian of the Mire | spills rotten water and calls its own |
+| **Namtar**, Guardian of Curses | sends wandering orbs and lunges at the hero |
+| **Lamassu**, Guardian of the Gates | rams the hero, and the ground around ripples in a ring |
+
+<img src="images/guardian.png" alt="Fighting Shahan, Guardian of Ice" width="100%">
+
+- At two thirds and at one third of its health a guardian shields itself for two seconds.
+- Beat it and you get the item, Sparks, runes and gems, and sometimes the item goes up a tier.
+- If you run out of time the item is still yours, one tier lower.
+- 8 new runewords, 8 new cards and an event that calls a guardian are made for this hunt.
+
+<img src="images/h-techniques.png" alt="New hero techniques" width="100%">
+
+The new branches of the Soul Hearth no longer give plain bonuses. Each one is now a **technique**: a separate attack the hero never had before. There are 40 of them, 8 for each hero.
+
+<img src="images/technique-icons.png" alt="All 40 techniques" width="100%">
+
+| Hero | Techniques |
+|---|---|
+| **Warrior** | Anvil, Blood Crescent, Circling Shields, Lion's Roar, Boulder from the Sky, Boomerang Axe, Field Campfire, Trophy Sword |
+| **Wizard** | Circle of Fire, Ice Star, Storm Cloud, Whirlpool, Forbidden Sign, Comet, Mirror Shards, Searing Gaze |
+| **Hunter** | Hunting Falcon, Fan of Arrows, Powder Keg, Trap, Wolf, Strike from the Shadows, Heavy Arrow, Healer's Brew |
+| **Fighter** | Hail of Fists, Iron Wave, White Crane, Tiger, Dragon's Breath, Palm from the Sky, Circle of Void, Dice |
+| **Skullcrusher** | Flying Skulls, Blood Mark, Black Spear, Plague Cloud, War Drum, Ancestral Totem, Spirit Bear, Whirl of Tomahawks |
+
+The anvil hurls red-hot ingots for five seconds, the whirlpool drags the crowd together, the falcon finds its prey on its own. Small nodes teach the technique, notables add ways to set it off, keystones change it completely.
 
 <img src="images/hearth.png" alt="The Steel Storm branch in the Soul Hearth" width="100%">
 
-**The Firmament got its own rules.** Its stars no longer do what the cards do. They give strength that grows during the run (with every minute, elite or card) and change the run itself: how often events come, how lucky your finds are, what your runewords are worth. Every node and star has a picture of its own.
+<img src="images/h-stars.png" alt="Two hundred new stars" width="100%">
 
-**Four more tabs at the Blessing Altar**: techniques, finds, guardian hunt, and runes and gems. The gold is the same, and you can take it back whenever you like.
+The stars of the Firmament no longer do what the tower cards do. Their names and the ones you have lit stay, the effects are all new:
+
+- **strength that grows during the run**: with every minute, level, elite, event or card;
+- **changes to the run itself**: how often events come, how lucky your finds are, how strong your runewords get.
+
+Every node and every star now has a picture of its own.
+
+<img src="images/star-icons.png" alt="Pictures of the Firmament stars" width="100%">
+
+<img src="images/h-blessings.png" alt="New blessings" width="100%">
+
+The Blessing Altar has four more tabs. They cost the same gold, each blessing has 25 levels, and you can take back what you spent whenever you like.
+
+| Tab | Blessings and what they give at level 25 |
+|---|---|
+| **Techniques** | Lion's Grip: techniques hit 25% harder. Long Trail: they last 30% longer. Double Swing: 10% for a technique to launch twice. Call of the Ancestors: 25% for a special attack to call a random technique, even one you have not learned |
+| **Finds** | Winged Key: 7.5% for a legendary find to go up a tier. Stardust: 30% more Sparks. Full Pantry: 10% for a legendary item to drop as a pair. Cut Stone: facets are 15% stronger |
+| **Hunt** | Hunter's Eye: 30% more damage to guardians. Stone Skin: they deal 25% less damage to you. Knock at the Gates: guardians come one and a half times as often. The Broken Seal: 20% for one more tier after a win |
+| **Craft** | Scribe's Hand: 15% for a rune to be a rank higher. Clear Water: 15% for a gem to be of better quality. Magic Circle: 20% for a rune or a gem to drop as a pair. Honest Scales: cutting gems and inscribing words costs 25% less |
 
 <img src="images/altar.png" alt="Blessings of the guardian hunt" width="100%">
 
-**Minimap.** F5 shows or hides it. Enemies, elites, bosses, events and good loot around the hero; the corner, the size and the range can be changed in the mod window.
+<img src="images/h-map.png" alt="Minimap" width="100%">
+
+A round map in the corner shows enemies, elites, bosses, events and good loot around the hero. F5 hides it and brings it back; the corner, size, range and opacity can be changed in the mod window.
+
+The map also shows the **Golden Trail**: all ten piles of gold now lie there at once and glow, so there is no more guessing where to run.
 
 <img src="images/trail.png" alt="The Golden Trail on the floor and on the minimap" width="100%">
 
-**Also.** The mod's gems and runes are now visible in the game's bag. The Golden Trail shows all ten piles of gold at once, and they glow.
+<img src="images/h-bag.png" alt="Runes and gems in the bag" width="100%">
+
+The mod's runes and gems are now in the game's own bag, right after the native ones. The tooltip tells you how many you have and which runewords need them.
 
 <img src="images/bag.png" alt="Babylonian runes in the bag of the game" width="100%">
 
 ## New in 0.3
 
-**English.** Items, runes, cards, stars, feats and settings. The mod takes the language from the game; to choose it by hand, use the last tab of the mod window.
+Version 0.3 built the mod into the tower itself: the new things grow right in the Soul Hearth and stand on the blacksmith's page, not only in the mod window.
 
-**Depths of the Hearth.** The Soul Hearth has grown: every hero gets 8 new branches with 192 nodes, four to the left of the game's tree and four to the right. Small nodes cost 1 point, notables 3, keystones 5, and of the two keystones in a branch you take one. The points are separate from the game's: one for every floor, every win and every star of a feat. You can take them back for free at any time.
+<img src="images/h-depths.png" alt="Depths of the Hearth" width="100%">
 
-**The Firmament as one tree.** All two hundred stars are on a single map in a window of its own. Drag it with the mouse, zoom with the wheel, light the stars next to the ones you already have. It opens from the mod window and from the Soul Hearth.
+The Soul Hearth has grown: every hero gets 8 new branches with 192 nodes, four to the left of the game's tree and four to the right.
 
-**Runes and gems at the blacksmith.** The gem and rune pages of the blacksmith in the tower have a switch at the bottom: the game's own on one side, Babylonian gems and runewords on the other. Right-click an item on the hero or in the bag, then click what you want to put in.
+| Node | Cost | How many you can take in a branch |
+|---|---|---|
+| Small | 1 point | all, up to three levels each |
+| Notable | 3 points | all |
+| Keystone | 5 points | one of two |
+
+The points are separate from the game's: one for every floor, every win and every star of a feat. You can take them back for free at any time.
+
+<img src="images/h-tree.png" alt="The Firmament as one tree" width="100%">
+
+All two hundred stars are now on a single map in a window of its own. Drag it with the mouse, zoom with the wheel, light the stars next to the ones you already have. It opens from the mod window and from the Soul Hearth.
+
+<img src="images/heaven.png" alt="The Firmament: twenty branches around the hero" width="100%">
+
+<img src="images/h-smith.png" alt="At the blacksmith" width="100%">
+
+The gem and rune pages of the blacksmith in the tower have a switch: the game's own on one side, Babylonian gems and runewords on the other. Right-click an item on the hero or in the bag, then click what you want to put in.
 
 <img src="images/smith.png" alt="Babylonian gems on the blacksmith's page" width="100%">
 
-**Fixed.** The mouse pointer no longer hides behind the mod window and the event windows. The Comfort tab opens without errors. "Save mana" now really keeps the share you set. Escape closes only the mod window, without opening the game menu under it.
+<img src="images/h-english.png" alt="English" width="100%">
+
+Items, runes, cards, stars, feats and settings are all in English. The mod takes the language from the game; to choose it by hand, use the last tab of the mod window.
+
+**Fixed in 0.3**
+
+- The mouse pointer no longer hides behind the mod window and the event windows.
+- The Comfort tab opens without errors.
+- "Save mana" now really keeps the share you set.
+- Escape closes only the mod window, without opening the game menu under it.
 
 ## New in 0.2: Legacy of Babylon
 
@@ -143,8 +226,6 @@ Two or more runes make a **runeword**, which goes onto a legendary item. There a
 <img src="images/h-heaven.png" alt="The Firmament" width="100%">
 
 **200 more stars for every hero**: 14 shared branches and 6 paths of the hero's own. The Warrior has the Smith, the Berserker, the Guard, the Axe, the Warlord and the Mountain; the other four heroes have their own. Stars have three levels, and at the end of each branch waits a guiding star, which usually changes the fight itself and not just a number. Points come from floors, wins and feats, and you can move them around at any time for free.
-
-<img src="images/heaven.png" alt="The Firmament: twenty branches around the hero" width="100%">
 
 <img src="images/h-cards.png" alt="Tower cards" width="100%">
 
