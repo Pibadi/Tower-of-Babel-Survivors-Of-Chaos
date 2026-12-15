@@ -4,41 +4,65 @@
 
 # Babel Forge
 
-Babel Forge is a big content mod for **Tower of Babel: Survivors of Chaos**. In the base game a legendary item is where the road ends. With the mod it is where the road starts: legendaries come in fifteen tiers, and each tier glows on the floor in its own colour. On top of that there are 405 items in 45 sets, runes and runewords, gems, 122 new cards to pick during a run and two hundred stars for every hero.
+Babel Forge is a big content mod for **Tower of Babel: Survivors of Chaos**. In the base game a legendary item is where the road ends. With the mod it is where the road starts: legendaries come in fifteen tiers, and each tier glows on the floor in its own colour. On top of that there are 405 items in 45 sets, runes and runewords, gems, 130 new cards to pick during a run and two hundred stars for every hero.
 
 It still plays like the tower you know: same heroes, same floors, same crowds, just a lot more to chase. The mod keeps its own save and does not change your regular one.
 
 > **The mod speaks English and Russian** and follows the language of the game. Some screenshots below were taken in Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 0.3</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 0.4</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Babel Forge |
 |---|---|---|
 | Tiers of a legendary item | one | 15, each with its own light |
 | Set items | none | 405 items in 45 sets |
 | Legendary properties | the game's own | 74 more |
-| Runes | 24 | 60 more, and 60 runewords |
+| Runes | 24 | 60 more, and 68 runewords |
 | Gems | 7 kinds | 50 more, five qualities each |
-| Hero tree | the Soul Hearth | plus 192 nodes in the Hearth itself, a constellation and 200 stars of the Firmament |
-| Level-up choice | skills | plus 122 tower cards |
-| Events during a run | none | 14 |
+| Hero tree | the Soul Hearth | plus 40 new attacks in the Hearth itself, a constellation and 200 stars of the Firmament |
+| Level-up choice | skills | plus 130 tower cards |
+| Events during a run | none | 15, and guardians that protect rare finds |
+| Blessing Altar | 8 tabs | 4 more tabs, 16 blessings |
 | Run rules | floor difficulty | 25 modifiers to choose from |
 | High-level skills | bigger numbers | 24 evolutions with new behaviour |
 
 ## Contents
 
+- [New in 0.4](#new-in-04): tier guardians, new attacks for every hero, the minimap, new blessings
 - [New in 0.3](#new-in-03): English, the Depths of the Hearth, the Firmament as a tree, runes and gems at the blacksmith
 - [New in 0.2: Legacy of Babylon](#new-in-02-legacy-of-babylon): tiers with their own light, sets, runes, gems, the Firmament, cards, nine new events
 - [Everything else the mod adds](#everything-else-the-mod-adds): the forge, new legendaries, houses, modifiers, evolutions, feats, comfort
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
+
+## New in 0.4
+
+**Tier guardians.** An especially rare find may be sealed. You see the item at once, but you cannot pick it up until you beat its guardian, and you have 90 seconds for that. There are six of them, named after the old gods of fire, ice, storm, mire, curses and gates, and each fights in its own way: rings of fire, fans of ice spears, wandering lightning, pools of rotten water. At two thirds and at one third of its health a guardian shields itself for two seconds. Beat it and you get the item, Sparks, runes and gems, and sometimes the item goes up a tier. If you run out of time the item is still yours, one tier lower. 8 new runewords and 8 new cards are made for this hunt.
+
+<img src="images/guardian.png" alt="Fighting Shahan, the Guardian of Ice" width="100%">
+
+**New attacks in the Soul Hearth.** The new branches used to give plain bonuses. Now each one is a technique of the hero: the Warrior puts down an anvil that hurls red-hot ingots, the Wizard calls a storm cloud, the Hunter sends out a falcon, the Fighter strikes with a palm from the sky, and the bear spirit fights for the Skullcrusher. Small nodes teach the technique, notables add ways to set it off, keystones change it completely. 40 techniques in all, 8 for each hero.
+
+<img src="images/hearth.png" alt="The Steel Storm branch in the Soul Hearth" width="100%">
+
+**The Firmament got its own rules.** Its stars no longer do what the cards do. They give strength that grows during the run (with every minute, elite or card) and change the run itself: how often events come, how lucky your finds are, what your runewords are worth. Every node and star has a picture of its own.
+
+**Four more tabs at the Blessing Altar**: techniques, finds, guardian hunt, and runes and gems. The gold is the same, and you can take it back whenever you like.
+
+<img src="images/altar.png" alt="Blessings of the guardian hunt" width="100%">
+
+**Minimap.** F5 shows or hides it. Enemies, elites, bosses, events and good loot around the hero; the corner, the size and the range can be changed in the mod window.
+
+<img src="images/trail.png" alt="The Golden Trail on the floor and on the minimap" width="100%">
+
+**Also.** The mod's gems and runes are now visible in the game's bag. The Golden Trail shows all ten piles of gold at once, and they glow.
+
+<img src="images/bag.png" alt="Babylonian runes in the bag of the game" width="100%">
 
 ## New in 0.3
 
 **English.** Items, runes, cards, stars, feats and settings. The mod takes the language from the game; to choose it by hand, use the last tab of the mod window.
 
 **Depths of the Hearth.** The Soul Hearth has grown: every hero gets 8 new branches with 192 nodes, four to the left of the game's tree and four to the right. Small nodes cost 1 point, notables 3, keystones 5, and of the two keystones in a branch you take one. The points are separate from the game's: one for every floor, every win and every star of a feat. You can take them back for free at any time.
-
-<img src="images/hearth.png" alt="New branches on both sides of the Soul Hearth" width="100%">
 
 **The Firmament as one tree.** All two hundred stars are on a single map in a window of its own. Drag it with the mouse, zoom with the wheel, light the stars next to the ones you already have. It opens from the mod window and from the Soul Hearth.
 
@@ -104,7 +128,7 @@ The first three sets drop from item level 1, the last ones from 47. You can **ca
 
 <img src="images/rune-icons.png" alt="All 60 runes" width="100%">
 
-Two or more runes make a **runeword**, which goes onto a legendary item. There are 60 of them, from the simple Heat (+17% fire skill damage, +9% against burning enemies) to long ones worth building a whole outfit around. The full list is open from the start, and a button leaves only the words you already have the runes for.
+Two or more runes make a **runeword**, which goes onto a legendary item. There are 68 of them, from the simple Heat (+17% fire skill damage, +9% against burning enemies) to long ones worth building a whole outfit around. The full list is open from the start, and a button leaves only the words you already have the runes for.
 
 <img src="images/runewords.png" alt="The runes tab" width="100%">
 
@@ -124,7 +148,7 @@ Two or more runes make a **runeword**, which goes onto a legendary item. There a
 
 <img src="images/h-cards.png" alt="Tower cards" width="100%">
 
-On level-up you may now see **tower cards** among the skills, 122 in all: common, rare, exceptional and legendary. They last until the end of the run. On levels 10, 20, 30 and so on all three cards come from the tower. Reroll, ban and blessing work on them too.
+On level-up you may now see **tower cards** among the skills, 130 in all: common, rare, exceptional and legendary. They last until the end of the run. On levels 10, 20, 30 and so on all three cards come from the tower. Reroll, ban and blessing work on them too.
 
 <img src="images/cards.png" alt="Tower cards among the skills on level-up" width="100%">
 
@@ -177,7 +201,7 @@ Each of the 24 active skills turns into something new at level 10 if its passive
 
 <img src="images/h-feats.png" alt="Feats and the Journal" width="100%">
 
-71 feats for battle, the tower, mastery, finds and the forge. They count by themselves and give Sparks and constellation points. The journal keeps your latest runs: damage by skill, time, finds.
+74 feats for battle, the tower, mastery, finds and the forge. They count by themselves and give Sparks and constellation points. The journal keeps your latest runs: damage by skill, time, finds.
 
 <img src="images/h-comfort.png" alt="Comfort" width="100%">
 
@@ -194,6 +218,7 @@ Each of the 24 active skills turns into something new at level 10 if its passive
 | F8 | the mod window: forge, sets, runes, stars, settings |
 | F7 | run speed |
 | F6 | damage meter |
+| F5 | minimap |
 | L | lock the item under the cursor in the bag or stash |
 | K | item highlighting in the bag or stash |
 
@@ -202,7 +227,7 @@ Keys can be changed in `BepInEx\config\babelforge.cfg`.
 ## Installation
 
 1. Close the game.
-2. Download `BabelForge-0.3.0.zip` from the [releases page](../../releases/latest) and unpack it anywhere.
+2. Download `BabelForge-0.4.0.zip` from the [releases page](../../releases/latest) and unpack it anywhere.
 3. Run `Install.cmd`. It finds the game in Steam, checks its version, backs up your saves and adds the BepInEx loader with the mod. The game's own files are not changed.
 4. Start the game from Steam. The first start takes a minute or two: the loader prepares its files and downloads the Unity libraries from the BepInEx site once, so you need to be online.
 5. Press **F8** in the game.
