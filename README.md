@@ -31,7 +31,7 @@ It still plays like the tower you know: same heroes, same floors, same crowds, j
 - [Everything else the mod adds](#everything-else-the-mod-adds): the forge, new legendaries, houses, modifiers, evolutions, feats, comfort
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
 
-## New in 0.2: Legacy of Babel
+## New in 0.2: Legacy of Babylon
 
 Version 0.2 is about loot. You can now see what dropped before you run up to it, and most runs bring home something that fits a new build.
 
