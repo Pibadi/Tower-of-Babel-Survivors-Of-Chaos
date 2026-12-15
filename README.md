@@ -8,9 +8,9 @@ Babel Forge is a big content mod for **Tower of Babel: Survivors of Chaos**. In 
 
 It still plays like the tower you know: same heroes, same floors, same crowds, just a lot more to chase. The mod keeps its own save and does not change your regular one.
 
-> **The mod's texts are in Russian only for now.** An English version is the first thing on the [roadmap](ROADMAP.md). The screenshots below show the Russian interface.
+> **The mod speaks English and Russian** and follows the language of the game. Some screenshots below were taken in Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 0.2</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 0.3</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Babel Forge |
 |---|---|---|
@@ -19,7 +19,7 @@ It still plays like the tower you know: same heroes, same floors, same crowds, j
 | Legendary properties | the game's own | 74 more |
 | Runes | 24 | 60 more, and 60 runewords |
 | Gems | 7 kinds | 50 more, five qualities each |
-| Hero tree | the Soul Hearth | plus a constellation and 200 stars of the Firmament |
+| Hero tree | the Soul Hearth | plus 192 nodes in the Hearth itself, a constellation and 200 stars of the Firmament |
 | Level-up choice | skills | plus 122 tower cards |
 | Events during a run | none | 14 |
 | Run rules | floor difficulty | 25 modifiers to choose from |
@@ -27,9 +27,26 @@ It still plays like the tower you know: same heroes, same floors, same crowds, j
 
 ## Contents
 
+- [New in 0.3](#new-in-03): English, the Depths of the Hearth, the Firmament as a tree, runes and gems at the blacksmith
 - [New in 0.2: Legacy of Babylon](#new-in-02-legacy-of-babylon): tiers with their own light, sets, runes, gems, the Firmament, cards, nine new events
 - [Everything else the mod adds](#everything-else-the-mod-adds): the forge, new legendaries, houses, modifiers, evolutions, feats, comfort
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
+
+## New in 0.3
+
+**English.** Items, runes, cards, stars, feats and settings. The mod takes the language from the game; to choose it by hand, use the last tab of the mod window.
+
+**Depths of the Hearth.** The Soul Hearth has grown: every hero gets 8 new branches with 192 nodes, four to the left of the game's tree and four to the right. Small nodes cost 1 point, notables 3, keystones 5, and of the two keystones in a branch you take one. The points are separate from the game's: one for every floor, every win and every star of a feat. You can take them back for free at any time.
+
+<img src="images/hearth.png" alt="New branches on both sides of the Soul Hearth" width="100%">
+
+**The Firmament as one tree.** All two hundred stars are on a single map in a window of its own. Drag it with the mouse, zoom with the wheel, light the stars next to the ones you already have. It opens from the mod window and from the Soul Hearth.
+
+**Runes and gems at the blacksmith.** The gem and rune pages of the blacksmith in the tower have a switch at the bottom: the game's own on one side, Babylonian gems and runewords on the other. Right-click an item on the hero or in the bag, then click what you want to put in.
+
+<img src="images/smith.png" alt="Babylonian gems on the blacksmith's page" width="100%">
+
+**Fixed.** The mouse pointer no longer hides behind the mod window and the event windows. The Comfort tab opens without errors. "Save mana" now really keeps the share you set. Escape closes only the mod window, without opening the game menu under it.
 
 ## New in 0.2: Legacy of Babylon
 
@@ -103,7 +120,7 @@ Two or more runes make a **runeword**, which goes onto a legendary item. There a
 
 **200 more stars for every hero**: 14 shared branches and 6 paths of the hero's own. The Warrior has the Smith, the Berserker, the Guard, the Axe, the Warlord and the Mountain; the other four heroes have their own. Stars have three levels, and at the end of each branch waits a guiding star, which usually changes the fight itself and not just a number. Points come from floors, wins and feats, and you can move them around at any time for free.
 
-<img src="images/heaven.png" alt="Hero paths on the Firmament tab" width="100%">
+<img src="images/heaven.png" alt="The Firmament: twenty branches around the hero" width="100%">
 
 <img src="images/h-cards.png" alt="Tower cards" width="100%">
 
@@ -148,7 +165,7 @@ No luck with drops? Raise the item yourself. Between runs the forge (F8) lifts a
 
 - Tiers V, X and XV open **facets**: extra properties, each stronger than the one before. Don't like them? They can be rerolled.
 - Every legendary belongs to one of eight **houses**: Marduk, Ishtar, Shamash, Sin, Adad, Nergal, Ea, Ninurta. Two, four and six items of one house give bonuses.
-- **74 new legendary properties** join the loot. Hunger of the Abyss gives +0.5% to all damage for 10 seconds with every kill; Frozen Verdict gives +40% damage to fully chilled enemies.
+- **74 new legendary properties** join the loot. Hunger of the Abyss gives +0.5% to all damage for 10 seconds with every kill; Icy Verdict gives +40% damage to fully chilled enemies.
 
 <img src="images/h-mutators.png" alt="Run modifiers" width="100%">
 
@@ -185,7 +202,7 @@ Keys can be changed in `BepInEx\config\babelforge.cfg`.
 ## Installation
 
 1. Close the game.
-2. Download `BabelForge-0.2.0.zip` from the [releases page](../../releases/latest) and unpack it anywhere.
+2. Download `BabelForge-0.3.0.zip` from the [releases page](../../releases/latest) and unpack it anywhere.
 3. Run `Install.cmd`. It finds the game in Steam, checks its version, backs up your saves and adds the BepInEx loader with the mod. The game's own files are not changed.
 4. Start the game from Steam. The first start takes a minute or two: the loader prepares its files and downloads the Unity libraries from the BepInEx site once, so you need to be online.
 5. Press **F8** in the game.
