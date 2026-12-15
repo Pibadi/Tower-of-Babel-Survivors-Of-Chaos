@@ -1,0 +1,212 @@
+<p align="center"><img src="images/banner.png" alt="Babel Forge" width="100%"></p>
+
+<p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
+
+# Babel Forge
+
+Babel Forge is a big content mod for **Tower of Babel: Survivors of Chaos**. In the base game a legendary item is where the road ends. With the mod it is where the road starts: legendaries come in fifteen tiers, and each tier glows on the floor in its own colour. On top of that there are 405 items in 45 sets, runes and runewords, gems, 122 new cards to pick during a run and two hundred stars for every hero.
+
+It still plays like the tower you know: same heroes, same floors, same crowds, just a lot more to chase. The mod keeps its own save and does not change your regular one.
+
+> **The mod's texts are in Russian only for now.** An English version is the first thing on the [roadmap](ROADMAP.md). The screenshots below show the Russian interface.
+
+<p align="center"><a href="../../releases/latest"><b>Download version 0.2</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+
+| | Base game | With Babel Forge |
+|---|---|---|
+| Tiers of a legendary item | one | 15, each with its own light |
+| Set items | none | 405 items in 45 sets |
+| Legendary properties | the game's own | 74 more |
+| Runes | 24 | 60 more, and 60 runewords |
+| Gems | 7 kinds | 50 more, five qualities each |
+| Hero tree | the Soul Hearth | plus a constellation and 200 stars of the Firmament |
+| Level-up choice | skills | plus 122 tower cards |
+| Events during a run | none | 14 |
+| Run rules | floor difficulty | 25 modifiers to choose from |
+| High-level skills | bigger numbers | 24 evolutions with new behaviour |
+
+## Contents
+
+- [New in 0.2: Legacy of Babylon](#new-in-02-legacy-of-babylon): tiers with their own light, sets, runes, gems, the Firmament, cards, nine new events
+- [Everything else the mod adds](#everything-else-the-mod-adds): the forge, new legendaries, houses, modifiers, evolutions, feats, comfort
+- [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
+
+## New in 0.2: Legacy of Babel
+
+Version 0.2 is about loot. You can now see what dropped before you run up to it, and most runs bring home something that fits a new build.
+
+<img src="images/h-tiers.png" alt="Fifteen tiers" width="100%">
+
+The tier is decided the moment an item drops. The circle on the floor and the pillar of light show its colour right away, and finds of tier VIII and up are also announced at the top of the screen. Every tier makes all properties of the item stronger, the legendary one included: at XV they are almost two and a half times what they were at I.
+
+<img src="images/tiers.png" alt="Items of different tiers on the floor, each in a pillar of its own colour" width="100%">
+
+| Tier | Name | Power | Tier | Name | Power |
+|---|---|---|---|---|---|
+| I | Legendary | ×1.00 | IX | Solar | ×1.67 |
+| II | Tempered | ×1.06 | X | Heavenly | ×1.78 |
+| III | Noble | ×1.13 | XI | Primeval | ×1.90 |
+| IV | Royal | ×1.21 | XII | Chaotic | ×2.02 |
+| V | Temple | ×1.29 | XIII | Divine | ×2.15 |
+| VI | Runic | ×1.38 | XIV | Eternal | ×2.29 |
+| VII | Stellar | ×1.47 | XV | Babylonian | ×2.43 |
+| VIII | Lunar | ×1.57 | | | |
+
+Any of them can drop, even XV. The higher the item level, the better the odds:
+
+| Item level | V or higher | X or higher | XIII or higher | XV |
+|---|---|---|---|---|
+| 10 | 5% | 0.12% | 1 in 11,000 | 1 in 60,000 |
+| 30 | 11% | 0.7% | 1 in 750 | 1 in 2,300 |
+| 51 | 22% | 3.3% | 1 in 94 | 1 in 200 |
+
+- After 60 legendary finds in a row without XIII–XV, each next one gets 2% more chance of being XIII. A dry streak never lasts forever.
+- The exact odds for your items are in the game, on the tiers tab of the mod window.
+
+<img src="images/tiers-table.png" alt="The tiers tab with drop chances" width="100%">
+
+<img src="images/h-sets.png" alt="Forty-five sets" width="100%">
+
+Each set has nine items: weapon, helmet, armour, gloves, belt, boots, amulet, ring and cloak, all with their own icons. Bonuses come for wearing 2, 4, 6 and 8 different pieces, and the last one usually changes how you play.
+
+<img src="images/set-icons.png" alt="Items of eighteen sets" width="100%">
+
+| Set | 2 pieces | 4 pieces |
+|---|---|---|
+| Grey Warden | +15% armour | 7% less damage taken while standing still, +7% health |
+| Ashen King | +15% fire skill damage | +50% damage to burning enemies |
+| Everfrost | +15% ice skill damage | +50% damage to chilled enemies |
+
+The first three sets drop from item level 1, the last ones from 47. You can **call** the set you want on the sets tab, and then about every fifth legendary will belong to it.
+
+<img src="images/set-item.png" alt="A tier XIII set item next to the one being worn" width="100%">
+
+<img src="images/h-runes.png" alt="Runes and runewords" width="100%">
+
+60 Babylonian runes drop from enemies: more often from elites, always from bosses. They are kept apart from the game's own runes and take no bag space. Three of a kind fuse into one of the next rank, and a rune you lack for a word can be carved for Sparks.
+
+<img src="images/rune-icons.png" alt="All 60 runes" width="100%">
+
+Two or more runes make a **runeword**, which goes onto a legendary item. There are 60 of them, from the simple Heat (+17% fire skill damage, +9% against burning enemies) to long ones worth building a whole outfit around. The full list is open from the start, and a button leaves only the words you already have the runes for.
+
+<img src="images/runewords.png" alt="The runes tab" width="100%">
+
+<img src="images/h-gems.png" alt="Fifty gems" width="100%">
+
+50 gems, five qualities each. Three of a kind turn into a better one, and a single gem can be cut for Sparks. They go into legendary items, come out for free, and an item broken down in the forge gives its gems back.
+
+<img src="images/gem-icons.png" alt="All 50 gems" width="100%">
+
+<img src="images/gems-tab.png" alt="The gems tab" width="100%">
+
+<img src="images/h-heaven.png" alt="The Firmament" width="100%">
+
+**200 more stars for every hero**: 14 shared branches and 6 paths of the hero's own. The Warrior has the Smith, the Berserker, the Guard, the Axe, the Warlord and the Mountain; the other four heroes have their own. Stars have three levels, and at the end of each branch waits a guiding star, which usually changes the fight itself and not just a number. Points come from floors, wins and feats, and you can move them around at any time for free.
+
+<img src="images/heaven.png" alt="Hero paths on the Firmament tab" width="100%">
+
+<img src="images/h-cards.png" alt="Tower cards" width="100%">
+
+On level-up you may now see **tower cards** among the skills, 122 in all: common, rare, exceptional and legendary. They last until the end of the run. On levels 10, 20, 30 and so on all three cards come from the tower. Reroll, ban and blessing work on them too.
+
+<img src="images/cards.png" alt="Tower cards among the skills on level-up" width="100%">
+
+- **Clockmaker**: every 5 seconds one of your skills fires by itself, and all skills are 18% faster.
+- **Glass Heart**: +55% to all damage, but you take 8% more.
+- **Game of Fate**: +3 rerolls and +2 blessings right now.
+- **Stone Throne**: +55% damage while you stand still, and 22% less damage taken.
+
+<img src="images/card-icons.png" alt="Card art" width="100%">
+
+<img src="images/h-events.png" alt="Events" width="100%">
+
+The first event comes around the second minute, then one every minute or two. If you have to walk to it, a pointer shows the way. Nine new ones:
+
+| Event | What happens |
+|---|---|
+| Meteor shower | for 20 seconds rocks fall from the sky and hit the enemies below |
+| Wandering merchant | a tent appears: one of three goods for the gold of this run |
+| Duel of champions | three champions; beat them within a minute and a half for a rare card, items and runes |
+| Cursed obelisk | a strong gift with a curse attached, you may refuse |
+| Swarm | three times as many enemies, half as tough, and more experience for them |
+| Starfall | five runes and gems drop next to you |
+| Blood moon | angrier enemies, more elites, double gold and experience |
+| Blessed circle | inside the circle you deal 40% more damage and heal |
+| Golden trail | pick up all ten piles of gold, and the last one holds items |
+
+<img src="images/event-meteors.png" alt="Meteor shower" width="100%">
+
+<img src="images/event-moon.png" alt="Blood moon and the blessed circle" width="100%">
+
+The five older events are still there: the Golden Wave, the Magnetic Storm, the Bounty Hunter, the Guarded Chest and the Altar of Choice with its eight deals.
+
+## Everything else the mod adds
+
+<img src="images/h-forge.png" alt="The Forge" width="100%">
+
+No luck with drops? Raise the item yourself. Between runs the forge (F8) lifts an item's tier for **Sparks** and gold, always and without risk. Sparks come from runs, feats and breaking down spare items. The first step costs 6 Sparks, the last one 573.
+
+- Tiers V, X and XV open **facets**: extra properties, each stronger than the one before. Don't like them? They can be rerolled.
+- Every legendary belongs to one of eight **houses**: Marduk, Ishtar, Shamash, Sin, Adad, Nergal, Ea, Ninurta. Two, four and six items of one house give bonuses.
+- **74 new legendary properties** join the loot. Hunger of the Abyss gives +0.5% to all damage for 10 seconds with every kill; Frozen Verdict gives +40% damage to fully chilled enemies.
+
+<img src="images/h-mutators.png" alt="Run modifiers" width="100%">
+
+25 rules you switch on before a run for a bigger reward. Glass Soul: you hit one and a half times harder and take twice the damage, +40%. Hour of the Ox: you only see what is close to the hero, +25%. Wheel of Fortune: a random modifier from the list every minute. Several can be on at once; a lost run keeps half of the extra reward.
+
+<img src="images/h-evolutions.png" alt="Skill evolutions" width="100%">
+
+Each of the 24 active skills turns into something new at level 10 if its passive partner is levelled too. The Dagger becomes a fan of shuriken, Chain Lightning branches out to four more targets, the Phoenix comes back two more times. What goes with what is written right on the skill card.
+
+<img src="images/h-feats.png" alt="Feats and the Journal" width="100%">
+
+71 feats for battle, the tower, mastery, finds and the forge. They count by themselves and give Sparks and constellation points. The journal keeps your latest runs: damage by skill, time, finds.
+
+<img src="images/h-comfort.png" alt="Comfort" width="100%">
+
+- A damage meter in battle: which skill did how much.
+- Run speed, item locks, property quality in percent, highlighting of good items, sorting.
+- Less camera shake, fewer flashes and dimmer effects, short damage numbers.
+- Favourite skills show up more often, unwanted ones can be removed.
+- Almost everything can be tuned in the mod window: odds, difficulty, event pace, gold and experience.
+
+## Keys
+
+| Key | What it does |
+|---|---|
+| F8 | the mod window: forge, sets, runes, stars, settings |
+| F7 | run speed |
+| F6 | damage meter |
+| L | lock the item under the cursor in the bag or stash |
+| K | item highlighting in the bag or stash |
+
+Keys can be changed in `BepInEx\config\babelforge.cfg`.
+
+## Installation
+
+1. Close the game.
+2. Download `BabelForge-0.2.0.zip` from the [releases page](../../releases/latest) and unpack it anywhere.
+3. Run `Install.cmd`. It finds the game in Steam, checks its version, backs up your saves and adds the BepInEx loader with the mod. The game's own files are not changed.
+4. Start the game from Steam. The first start takes a minute or two: the loader prepares its files and downloads the Unity libraries from the BepInEx site once, so you need to be online.
+5. Press **F8** in the game.
+
+If the game is not found, point to it: `Install.cmd -GamePath "D:\Games\Tower of Babel"`.
+
+To update, run `Install.cmd` from the new version: your progress and settings stay.
+
+## Removal
+
+Close the game and run `Uninstall.cmd`. The game folder goes back to what it was before. The mod's save stays in case you return; `Uninstall.cmd -RemoveProfile` removes it as well (a copy goes to `Documents\BabelForge`).
+
+## Good to know
+
+- Windows, the Steam version of the game, **1.1.1**. If the game updates, the installer tells you so and installs nothing until a new version of the mod is out.
+- **A separate save.** On the first start the mod copies your progress into its own profile and plays there from then on. Your regular save stays as it was.
+- **Leaderboards and achievements.** With the mod installed, results are not sent to the leaderboards. In the separate profile Steam achievements are not given either.
+- If you only want the comfort features, switch the mode on the last tab of the mod window: the mod then uses your regular save and leaves the balance alone.
+- **Balance** is measured with one yardstick: every card, gem, word and set is compared with what the game itself drops. In live play it has been checked on the middle floors. If something feels too strong or too weak on high ones, tell me in [Issues](../../issues), and meanwhile adjust it with a slider in the mod window.
+- This is a fan mod. The developers of the game did not make it and have not checked it.
+
+## License
+
+[MIT](LICENSE). The release archive also contains BepInEx and its libraries under their own licenses (see `THIRD-PARTY-NOTICES.md` inside). Tower of Babel: Survivors of Chaos belongs to its developers; the archive contains no game files.
