@@ -4,33 +4,36 @@
 
 # Babel Forge
 
-Babel Forge is a big content mod for **Tower of Babel: Survivors of Chaos**. In the base game a legendary item is where the road ends. With the mod it is where the road starts: legendaries come in fifteen tiers, and each tier glows on the floor in its own colour. On top of that there are 405 items in 45 sets, runes and runewords, gems, 143 new cards to pick during a run, two hundred stars for every hero, twelve trials with laws of their own and a caravan to trade with. Skills of six elements now combine into reactions.
+Babel Forge is a big content mod for **Tower of Babel: Survivors of Chaos**. In the base game a legendary item is where the road ends. With the mod it is where the road starts: legendaries come in fifteen tiers, and each tier glows on the floor in its own colour. On top of that there are 405 items in 45 sets, runes and runewords, gems, 153 new cards to pick during a run, two hundred stars for every hero, twelve trials with laws of their own and a caravan to trade with. Skills of six elements now combine into reactions, and from floor 12 the Chaos Gates open.
 
 It still plays like the tower you know: same heroes, same floors, same crowds, just a lot more to chase. The mod keeps its own save and does not change your regular one.
 
 > **The mod speaks English and Russian** and follows the language of the game. Some screenshots below were taken in Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 0.8</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 0.9</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Babel Forge |
 |---|---|---|
 | Tiers of a legendary item | one | 15, each with its own light |
 | Set items | none | 405 items in 45 sets |
-| Legendary properties | the game's own | 82 more |
-| Runes | 24 | 60 more, and 72 runewords |
+| Legendary properties | the game's own | 90 more |
+| Runes | 24 | 60 more, and 76 runewords |
 | Gems | 7 kinds | 50 more, with 5 qualities and 2 to 4 properties |
 | Hero tree | the Soul Hearth | plus 40 new attacks in the Hearth itself, a constellation and 200 stars of the Firmament |
-| Level-up choice | skills | plus 143 tower cards, and one of them gives you five to choose from |
+| Level-up choice | skills | plus 153 tower cards, and one of them gives you five to choose from |
 | Events during a run | none | 16, and guardians that protect rare finds |
+| Places on the floor | the game's own | nine more: a forge, a well, a library and others |
+| A rift during a run | none | the Chaos Gates: 5 laws and 5 masters |
 | Blessing Altar | 8 tabs | 4 more tabs, 16 blessings |
 | Run rules | floor difficulty | 25 modifiers to choose from |
 | Runs with a special law | none | 12 trials with 4 circles each, 12 relics, a daily trial |
-| Gold of a run | little to spend it on | 18 goods at the merchant, a bazaar, six mercenaries |
+| Gold of a run | little to spend it on | 18 goods at the merchant, a bazaar, six mercenaries who fight beside you |
 | High-level skills | bigger numbers | 24 evolutions with new behaviour and 6 unions |
 | Skills of different elements together | nothing | 15 reactions |
 
 ## Contents
 
+- [New in 0.9](#new-in-09): the Chaos Gates, nine places of the tower, companions and friendship, models instead of icons
 - [New in 0.8](#new-in-08): fifteen elemental reactions, six unions, a path to an evolution, the scribe's advice
 - [New in 0.7](#new-in-07): the caravan, a bazaar between runs, orders, six mercenaries, five cards to choose from
 - [New in 0.6](#new-in-06): twelve trials, relics, a daily trial, windows in the style of the game
@@ -40,6 +43,93 @@ It still plays like the tower you know: same heroes, same floors, same crowds, j
 - [New in 0.2: Legacy of Babylon](#new-in-02-legacy-of-babylon): tiers with their own light, sets, runes, gems, the Firmament, cards, nine new events
 - [Everything else the mod adds](#everything-else-the-mod-adds): the forge, new legendaries, houses, modifiers, evolutions, feats, comfort
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
+
+## New in 0.9
+
+Version 0.9 is about the **Chaos Gates**. Everything interesting used to pop up right next to the hero. Now there are places on the floor worth walking to, a rift may open from floor 12, and the person you hired goes into battle with you.
+
+<img src="images/h-gates.png" alt="The Chaos Gates" width="100%">
+
+From floor 12 the gates may open once per run. Entering is up to you, and you have a minute to decide. Beyond them a law of Chaos rules for a minute and a half, enemies hit 40% harder, and the master of that law is somewhere near. Beat the master and the law works for you until the end of the run.
+
+<img src="images/gates-choice.png" alt="The choice at the gates" width="100%">
+
+| Law | What changes | Master | Reward until the end of the run |
+|---|---|---|---|
+| **Weight** | You move 30% slower | Kingu | Monsters are 10% slower, +30% damage to nearby enemies |
+| **The Echo** | Every attack of the master repeats | Mummu | +25% skill damage, and skills cast themselves |
+| **Thirst** | Healing is five times weaker, life drains down to a third | Nergal | +45% damage, every 10 kills restore 2% life |
+| **Reversal** | Every ten seconds all blows, yours and theirs, switch between half again as strong and half as strong | Isimud | +10% crit chance, +30% crit damage, 5% less damage taken |
+| **The Whirlwind** | The wind pushes you and keeps changing direction | Pazuzu | +35% damage on the move, a wave around the hero every 8 seconds |
+
+You can enter under a vow: the master has twice the health, the reward is half again as big, and you get a tower card on top. If you have already cleared floor 21, the gates also give tokens of insight.
+
+<img src="images/gates-inside.png" alt="Fighting Nergal, Master of Thirst" width="100%">
+
+<img src="images/model-lords.png" alt="The five gate masters" width="100%">
+
+<img src="images/h-places.png" alt="Nine places of the tower" width="100%">
+
+Every run has three or four of the nine places on the floor. They are marked on the minimap and wait for you to come. Each works once.
+
+| Place | What is there |
+|---|---|
+| **Forge of the Fallen** | A temper until the end of the run: damage, crit, defence or luck |
+| **Well of Souls** | Throw in gold: the more you give, the better the gift. But the well may stay silent |
+| **Library** | One of your skills gains two levels |
+| **Tomb** | Boss-grade items and their guards. You can break all the seals at once: more items, more guards |
+| **Caravan Camp** | Rest by the fire, or an item at half price |
+| **Scales** | Trade one strength for another, such as defence for damage |
+| **Mirror** | Your shadow steps out of it. Beat it, and your next tower card comes with two levels at once |
+| **Cage** | The captive you free fights beside you until the end of the run |
+| **Brazier of Elements** | Reactions of one element become stronger |
+
+<img src="images/library-choice.png" alt="The choice in the Library" width="100%">
+
+The new Places and gates tab (F8) describes every place and law, and during a run it shows the gifts you already have.
+
+<img src="images/places-tab.png" alt="The Places and gates tab" width="100%">
+
+<img src="images/h-company.png" alt="Companions and friendship" width="100%">
+
+The six mercenaries of the caravan are no longer a line in the corner. The one you hire walks beside you, fights and minds their own craft. Friendship grows with every run you share, in five steps.
+
+<p align="center"><img src="images/model-people.png" alt="Six mercenaries" width="100%"></p>
+
+| Mercenary | From the third step | Personal request on the fifth |
+|---|---|---|
+| **Erra**, loot gatherer | Every third gathering brings a rune or a gem | Visit two tower places |
+| **Ninsun**, healer | Saves you once per run when you drop below 15% life | Go 25 seconds without a wound |
+| **Adad**, elite archer | Every fifth shot pierces four more enemies | Kill 15 elites |
+| **Lugal**, shield bearer | A blow caught on the shield spreads as a wave | Defeat a tier guardian or a gate master |
+| **Nabu**, event cartographer | Finds one more place on the floor | Visit three tower places |
+| **Tamkar**, bookkeeper | Finds gold once a minute | Buy two goods from the merchant |
+
+The second step makes the companion's craft stronger, the fourth doubles their blows. For a personal request they thank you with a gift until the end of the run. Mercenaries do not go into trials.
+
+<img src="images/friendship-ru.png" alt="Friendship on the Caravan tab" width="100%">
+
+<img src="images/h-models.png" alt="Drawn like the tower itself" width="100%">
+
+The merchant, the altar and the wagon used to be icons on the map. Now they are buildings and people drawn at the same angle as the tower itself, with light and shadow, and the hero can walk behind them. The six tier guardians have got looks of their own too.
+
+<img src="images/wagon.png" alt="The caravan wagon" width="100%">
+
+<img src="images/model-props.png" alt="Buildings" width="100%">
+
+<img src="images/model-guards.png" alt="Six tier guardians" width="100%">
+
+<img src="images/h-ch-finds.png" alt="Cards, legends, runewords" width="100%">
+
+- **Ten tower cards.** Wanderer's Map adds one more place to the floor, Pilgrim gives +6% damage and some defence for every place you visit, and the legendary Conqueror of Chaos makes the laws on your side 60% stronger.
+- **Eight legendary properties.** Faithful Companion strengthens your companions, Law in Hand does the same for the laws of Chaos, and Treasures of Places sometimes brings a legendary item straight out of a tower place.
+- **Four runewords**: Friend's Hand, Brotherhood of the Road, Pilgrimage and Seal of the Gates.
+
+### Also in 0.9
+
+- The icon on the cards of the merchant, the altar and events sits exactly in the diamond of the frame.
+- Messages of the mod no longer cover the level-up window.
+- Places and gates can be switched off, and you can change how often the gates open: see the Balance tab.
 
 ## New in 0.8
 
@@ -499,7 +589,7 @@ The first three sets drop from item level 1, the last ones from 47. You can **ca
 
 <img src="images/rune-icons.png" alt="All 60 runes" width="100%">
 
-Two or more runes make a **runeword**, which goes onto a legendary item. There are 72 of them, from the simple Heat (+17% fire skill damage, +9% against burning enemies) to long ones worth building a whole outfit around. The full list is open from the start, and a button leaves only the words you already have the runes for.
+Two or more runes make a **runeword**, which goes onto a legendary item. There are 76 of them, from the simple Heat (+17% fire skill damage, +9% against burning enemies) to long ones worth building a whole outfit around. The full list is open from the start, and a button leaves only the words you already have the runes for.
 
 <img src="images/runewords.png" alt="The runes tab" width="100%">
 
@@ -517,7 +607,7 @@ Two or more runes make a **runeword**, which goes onto a legendary item. There a
 
 <img src="images/h-cards.png" alt="Tower cards" width="100%">
 
-On level-up you may now see **tower cards** among the skills, 143 in all: common, rare, exceptional and legendary. They last until the end of the run. On levels 10, 20, 30 and so on all three cards come from the tower. Reroll, ban and blessing work on them too.
+On level-up you may now see **tower cards** among the skills, 153 in all: common, rare, exceptional and legendary. They last until the end of the run. On levels 10, 20, 30 and so on all three cards come from the tower. Reroll, ban and blessing work on them too.
 
 <img src="images/cards.png" alt="Tower cards among the skills on level-up" width="100%">
 
@@ -558,7 +648,7 @@ No luck with drops? Raise the item yourself. Between runs the forge (F8) lifts a
 
 - Tiers V, X and XV open **facets**: extra properties, each stronger than the one before. Don't like them? They can be rerolled.
 - Every legendary belongs to one of eight **houses**: Marduk, Ishtar, Shamash, Sin, Adad, Nergal, Ea, Ninurta. Two, four and six items of one house give bonuses.
-- **82 new legendary properties** join the loot. Hunger of the Abyss gives +0.5% to all damage for 10 seconds with every kill; Icy Verdict gives +40% damage to fully chilled enemies.
+- **90 new legendary properties** join the loot. Hunger of the Abyss gives +0.5% to all damage for 10 seconds with every kill; Icy Verdict gives +40% damage to fully chilled enemies.
 
 <img src="images/h-mutators.png" alt="Run modifiers" width="100%">
 
@@ -596,7 +686,7 @@ Keys can be changed in `BepInEx\config\babelforge.cfg`.
 ## Installation
 
 1. Close the game.
-2. Download `BabelForge-0.4.0.zip` from the [releases page](../../releases/latest) and unpack it anywhere.
+2. Download `BabelForge-0.9.0.zip` from the [releases page](../../releases/latest) and unpack it anywhere.
 3. Run `Install.cmd`. It finds the game in Steam, checks its version, backs up your saves and adds the BepInEx loader with the mod. The game's own files are not changed.
 4. Start the game from Steam. The first start takes a minute or two: the loader prepares its files and downloads the Unity libraries from the BepInEx site once, so you need to be online.
 5. Press **F8** in the game.
