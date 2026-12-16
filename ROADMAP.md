@@ -2,7 +2,7 @@
 
 # Babel Forge: roadmap
 
-What comes after 0.5. Each update has one big theme and a handful of things you will notice in play.
+What comes after 0.6. Each update has one big theme and a handful of things you will notice in play.
 
 This is a plan, not a promise. Things may move between versions, change shape or be dropped if they do not play well. There are no dates.
 
@@ -13,7 +13,7 @@ This is a plan, not a promise. Things may move between versions, change shape or
 | 0.3 | Second language | **released**: English, the Depths of the Hearth, the Firmament as a tree, runes and gems at the blacksmith |
 | 0.4 | Guardians of the tiers | **released**: guardians of rare finds, 40 new attacks in the Hearth, a new Firmament, new blessings, the minimap |
 | 0.5 | Gems and cards | **released**: gems with two to four properties, cards and frames in the style of the game, a plate on the title screen |
-| 0.6 | Trials | runs with set rules and rewards of their own |
+| 0.6 | Trials | **released**: twelve runs with a law of their own, four circles, relics, a daily trial, windows in the style of the game |
 
 ## 0.2: Legacy of Babylon (released)
 
@@ -31,12 +31,15 @@ The details are on the [mod page](README.md#new-in-04).
 
 The details are on the [mod page](README.md#new-in-05).
 
-## 0.6: Trials
+## 0.6: Trials (released)
 
-- **Runs with set rules**: fixed modifiers and a starting hand of cards.
-- A reward for the first clear, and personal bests in the Journal.
-- **High floors.** Balance changes where players get the furthest: tell me in [Issues](../../issues) how it plays for you.
+The details are on the [mod page](README.md#new-in-06).
+
+## Next
+
+- **Balance of the trials and high floors.** Circles III and IV first: tell me in [Issues](../../issues) how they play for you.
 - Support for a new version of the game, if one comes out.
+- The next update has no theme yet. If something is missing, suggest it.
 
 ## Not planned
 

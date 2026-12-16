@@ -4,13 +4,13 @@
 
 # Babel Forge
 
-Babel Forge is a big content mod for **Tower of Babel: Survivors of Chaos**. In the base game a legendary item is where the road ends. With the mod it is where the road starts: legendaries come in fifteen tiers, and each tier glows on the floor in its own colour. On top of that there are 405 items in 45 sets, runes and runewords, gems, 130 new cards to pick during a run and two hundred stars for every hero.
+Babel Forge is a big content mod for **Tower of Babel: Survivors of Chaos**. In the base game a legendary item is where the road ends. With the mod it is where the road starts: legendaries come in fifteen tiers, and each tier glows on the floor in its own colour. On top of that there are 405 items in 45 sets, runes and runewords, gems, 130 new cards to pick during a run, two hundred stars for every hero and twelve trials with laws of their own.
 
 It still plays like the tower you know: same heroes, same floors, same crowds, just a lot more to chase. The mod keeps its own save and does not change your regular one.
 
 > **The mod speaks English and Russian** and follows the language of the game. Some screenshots below were taken in Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 0.5</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 0.6</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Babel Forge |
 |---|---|---|
@@ -24,16 +24,86 @@ It still plays like the tower you know: same heroes, same floors, same crowds, j
 | Events during a run | none | 15, and guardians that protect rare finds |
 | Blessing Altar | 8 tabs | 4 more tabs, 16 blessings |
 | Run rules | floor difficulty | 25 modifiers to choose from |
+| Runs with a special law | none | 12 trials with 4 circles each, 12 relics, a daily trial |
 | High-level skills | bigger numbers | 24 evolutions with new behaviour |
 
 ## Contents
 
+- [New in 0.6](#new-in-06): twelve trials, relics, a daily trial, windows in the style of the game
 - [New in 0.5](#new-in-05): gems with several properties, cards like the game's own, a plate on the title screen
 - [New in 0.4](#new-in-04): tier guardians, new attacks for every hero, the minimap, new blessings
 - [New in 0.3](#new-in-03): English, the Depths of the Hearth, the Firmament as a tree, runes and gems at the blacksmith
 - [New in 0.2: Legacy of Babylon](#new-in-02-legacy-of-babylon): tiers with their own light, sets, runes, gems, the Firmament, cards, nine new events
 - [Everything else the mod adds](#everything-else-the-mod-adds): the forge, new legendaries, houses, modifiers, evolutions, feats, comfort
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
+
+## New in 0.6
+
+Version 0.6 is about **Trials**: twelve runs, and in each of them the tower lives by a law of its own. A flame you have to feed with kills. A usurer who comes every minute. A tower that gives you no skills.
+
+<img src="images/h-trials.png" alt="Twelve trials" width="100%">
+
+You pick a trial right in the elevator or Chaos Dungeon window. It shows the law, the modifier, three cards you will hold from the first second and the relic you get for winning.
+
+<img src="images/trial-lift.png" alt="Choosing a trial in the elevator window" width="100%">
+
+| Trial | Its law |
+|---|---|
+| **The Fading Lamp** | The flame fades and kills feed it. The weaker the light, the closer the dark, and once it is out your life drains too |
+| **The Hourglass** | It turns once a minute: kill almost as many as the minute before, or the enemies get stronger |
+| **The Usurer's Debt** | A third of your gold is taken every minute. Paying makes you stronger; if you cannot pay, a collector comes |
+| **The Scribe's Circle** | 60% more damage inside the circle, 60% less outside. It keeps moving and shrinking |
+| **Gates of the Six** | Tier guardians come one after another, up to six in a run |
+| **The Mute Tower** | You get a single skill. Every level brings a tower card instead |
+| **Seven Seals** | Random modifiers fall on the run one by one and stay until the end |
+| **The Pendulum** | By day you hit harder and get hurt more, by night the other way round. It swings every 12 seconds |
+| **Nine Lives** | No health bar. Any hit takes one of your nine lives |
+| **Great Hunt** | While a marked beast roams the tower, everyone else takes half damage |
+| **The Pillar of Salt** | Your power grows while you stand still, but the ground will not let you stand for long |
+| **The Ascent** | You start weak and gain strength with every level |
+
+<img src="images/trial-lamp.png" alt="The Fading Lamp in a fight" width="100%">
+
+Every trial has four circles. Winning one opens the next.
+
+| Circle | Where | Enemy health | Enemy damage | Run reward | Sparks for the first win |
+|---|---|---|---|---|---|
+| I | floor 3 and up | ×1 | ×1 | +30% | 40 |
+| II | floor 9 and up | ×1.25 | ×1.15 | +45% | 80 |
+| III | floor 16 and up | ×1.6 | ×1.3 | +60% | 150 |
+| IV | Chaos 15 and deeper | ×2 | ×1.5 | +80% | 300 |
+
+Your own modifiers and difficulty sliders do not apply to trials: the rules are the same for everyone.
+
+<img src="images/h-relics.png" alt="Twelve relics" width="100%">
+
+Winning a trial gives you its relic. You can wear it in any run, and it grows with the circles you clear. Once eight relics reach level II, a second slot opens.
+
+<img src="images/trial-icons.png" alt="Trial and relic icons" width="100%">
+
+- **The Undying Lamp**: a light around you strikes everyone nearby once a second.
+- **Frozen Sand**: when you drop below a third of your life, enemies around you freeze and you heal.
+- **The Ninth Life**: every so often a hit does no damage at all.
+- **Hunter's Mark**: the toughest enemy nearby takes far more damage.
+- **Key to the Gates**: a tier guardian comes on the third minute.
+
+<img src="images/trials-relics.png" alt="The Trials tab and relics" width="100%">
+
+<img src="images/h-daily.png" alt="Daily trial and records" width="100%">
+
+- **Daily trial.** A new mix of law, modifiers and cards every day, the same for every player. It works offline. The first win of the day pays Sparks, a rune and a gem.
+- **Records.** The mod keeps your best score in every trial, and the Journal shows which runs were trials.
+- **Mastery signs.** Every law has a goal of its own, such as beating the hourglass five times or keeping six lives out of nine.
+- **Eleven new feats.**
+
+<img src="images/h-native.png" alt="Windows made of the game itself" width="100%">
+
+The F8 window now looks like the game's own windows: the same frame, tabs, arrows, bars and buttons.
+
+<img src="images/window-native.png" alt="Mod settings" width="100%">
+
+- Pop-up messages no longer cover the boss bar.
+- Fixed a 0.5 bug: altars, circles, coins and other things on the floor were twice as large as they should be.
 
 ## New in 0.5
 
