@@ -4,32 +4,34 @@
 
 # Babel Forge
 
-Babel Forge is a big content mod for **Tower of Babel: Survivors of Chaos**. In the base game a legendary item is where the road ends. With the mod it is where the road starts: legendaries come in fifteen tiers, and each tier glows on the floor in its own colour. On top of that there are 405 items in 45 sets, runes and runewords, gems, 131 new cards to pick during a run, two hundred stars for every hero, twelve trials with laws of their own and a caravan to trade with.
+Babel Forge is a big content mod for **Tower of Babel: Survivors of Chaos**. In the base game a legendary item is where the road ends. With the mod it is where the road starts: legendaries come in fifteen tiers, and each tier glows on the floor in its own colour. On top of that there are 405 items in 45 sets, runes and runewords, gems, 143 new cards to pick during a run, two hundred stars for every hero, twelve trials with laws of their own and a caravan to trade with. Skills of six elements now combine into reactions.
 
 It still plays like the tower you know: same heroes, same floors, same crowds, just a lot more to chase. The mod keeps its own save and does not change your regular one.
 
 > **The mod speaks English and Russian** and follows the language of the game. Some screenshots below were taken in Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 0.7</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 0.8</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Babel Forge |
 |---|---|---|
 | Tiers of a legendary item | one | 15, each with its own light |
 | Set items | none | 405 items in 45 sets |
-| Legendary properties | the game's own | 74 more |
-| Runes | 24 | 60 more, and 68 runewords |
+| Legendary properties | the game's own | 82 more |
+| Runes | 24 | 60 more, and 72 runewords |
 | Gems | 7 kinds | 50 more, with 5 qualities and 2 to 4 properties |
 | Hero tree | the Soul Hearth | plus 40 new attacks in the Hearth itself, a constellation and 200 stars of the Firmament |
-| Level-up choice | skills | plus 131 tower cards, and one of them gives you five to choose from |
+| Level-up choice | skills | plus 143 tower cards, and one of them gives you five to choose from |
 | Events during a run | none | 16, and guardians that protect rare finds |
 | Blessing Altar | 8 tabs | 4 more tabs, 16 blessings |
 | Run rules | floor difficulty | 25 modifiers to choose from |
 | Runs with a special law | none | 12 trials with 4 circles each, 12 relics, a daily trial |
 | Gold of a run | little to spend it on | 18 goods at the merchant, a bazaar, six mercenaries |
-| High-level skills | bigger numbers | 24 evolutions with new behaviour |
+| High-level skills | bigger numbers | 24 evolutions with new behaviour and 6 unions |
+| Skills of different elements together | nothing | 15 reactions |
 
 ## Contents
 
+- [New in 0.8](#new-in-08): fifteen elemental reactions, six unions, a path to an evolution, the scribe's advice
 - [New in 0.7](#new-in-07): the caravan, a bazaar between runs, orders, six mercenaries, five cards to choose from
 - [New in 0.6](#new-in-06): twelve trials, relics, a daily trial, windows in the style of the game
 - [New in 0.5](#new-in-05): gems with several properties, cards like the game's own, a plate on the title screen
@@ -38,6 +40,88 @@ It still plays like the tower you know: same heroes, same floors, same crowds, j
 - [New in 0.2: Legacy of Babylon](#new-in-02-legacy-of-babylon): tiers with their own light, sets, runes, gems, the Firmament, cards, nine new events
 - [Everything else the mod adds](#everything-else-the-mod-adds): the forge, new legendaries, houses, modifiers, evolutions, feats, comfort
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
+
+## New in 0.8
+
+Version 0.8 is about the **Union of Elements**. Skills used to live on their own: take the eight strongest and you are done. Now it matters what meets what. Fire and ice make steam, ice and lightning turn an enemy into a conductor, light and darkness finish off the weak.
+
+<img src="images/h-elements.png" alt="Fifteen reactions" width="100%">
+
+When two skills of different elements hit the same enemy within three seconds, a reaction happens. There are six elements: steel, fire, ice, lightning, light and darkness. There is nothing to press.
+
+<img src="images/reactions-fight.png" alt="Reactions in a fight" width="100%">
+
+| Reaction | Elements | What happens |
+|---|---|---|
+| **Red-Hot Shards** | steel and fire | Shards hit the three nearest enemies for 60% of the hit each |
+| **Split** | steel and ice | An icy wave for 45% of the hit that chills everyone nearby |
+| **Lightning Rod** | steel and lightning | The enemy draws lightning for three seconds, six bolts for 30% each |
+| **Punishment** | steel and light | One more hit for 80%, twice as strong against elites, guardians and bosses |
+| **Opened Wound** | steel and darkness | Half of the damage taken over the next second is repeated |
+| **Steam** | fire and ice | A cloud for three seconds: it burns, and enemies inside deal 30% less damage |
+| **Explosion** | fire and lightning | The widest wave: 60% of the hit within four metres |
+| **Wildfire** | fire and light | The fire jumps to eight neighbours |
+| **Ashes** | fire and darkness | If the enemy dies within three seconds, it explodes |
+| **Superconductor** | ice and lightning | For four seconds the enemy takes 25% more damage from skills |
+| **Prism** | ice and light | Three beams at the farthest enemies, 65% of the hit each |
+| **Eternal Cold** | ice and darkness | A normal enemy freezes for a second and a half, a big one is weakened |
+| **Insight** | lightning and light | One of your skills casts itself, at most once in five seconds |
+| **Black Lightning** | lightning and darkness | Five jumps, each stronger than the last |
+| **Eclipse** | light and darkness | Normal enemies nearby with less than a fifth of their life die |
+
+Percentages are taken from the stronger of the two hits. One enemy can react at most once in a second and a half.
+
+The card of a new skill tells you which reactions it makes with the skills you already have. The card on the left shows the same kind of hint for an evolution, more on that below.
+
+<p align="center"><img src="images/reaction-cards-ru.png" alt="Hints on skill cards" width="70%"></p>
+
+The whole table is on the Elements tab (F8). During a run it shows which elements you have and how much damage each reaction has dealt.
+
+<img src="images/elements-tab.png" alt="The Elements tab" width="100%">
+
+<img src="images/h-unions.png" alt="Six great unions" width="100%">
+
+Two evolutions of different elements in one run open a union. The reaction of those elements becomes twice as strong, and you get something on top.
+
+| Union | Evolutions | What it gives |
+|---|---|---|
+| **Crucible** | steel and fire | A wave around the hero every 12 reactions. 60% more damage to enemies struck by a reaction |
+| **Funeral Pyre** | fire and darkness | A wave every 20 kills. 70% more damage to enemies below 35% life |
+| **Midnight** | ice and darkness | Every 12 reactions frost locks everyone nearby, and enemies struck by a reaction hit you 35% weaker |
+| **Ice Storm** | ice and lightning | Eight bolts every 10 reactions, 12% more crit chance after a reaction |
+| **Wrath of Heaven** | lightning and light | A skill casts itself every 12 reactions, 80% more crit damage after a reaction |
+| **Holy Blade** | steel and light | Every 12 reactions restore 3% life, 50% more damage to elites and bosses |
+
+<img src="images/unions-tab.png" alt="Unions on the Elements tab" width="100%">
+
+<img src="images/reaction-icons.png" alt="Icons of reactions and unions" width="100%">
+
+<img src="images/h-path.png" alt="A path to an evolution" width="100%">
+
+Evolutions have been here since 0.1, but luck decided whether you got the one you wanted. The Evolutions tab now has a Build button. Mark one, and its skill and mate come up more often on level-up until they are ready. The choice is kept for the next runs.
+
+<img src="images/path-tab.png" alt="The Build button on the Evolutions tab" width="100%">
+
+<img src="images/h-scribe.png" alt="The scribe's advice" width="100%">
+
+The mod has grown a lot of places to invest in, and they are easy to forget. After a run the scribe reminds you: Sparks are piling up, the Firmament has free points, you have the runes for a runeword. Three tips at most, each with a button that opens the right place. A tip you do not need can be hidden for good.
+
+<img src="images/scribe-tab.png" alt="The Scribe's Advice tab" width="100%">
+
+<img src="images/h-el-cards.png" alt="Cards, legends, runewords" width="100%">
+
+There is new loot and there are new cards for runs built around reactions.
+
+- **Twelve tower cards.** Spreading Ripples makes reactions wider, Long Echo keeps an element on an enemy for longer, and the legendary Treaty of Six Elements makes all reactions 70% stronger and more frequent.
+- **Eight legendary properties.** Double Response sometimes repeats a reaction, Infected Blade gives your basic attack the element of your last skill, Unity of Six makes reactions stronger for every element you carry.
+- **Four runewords.** Union of Two Rivers, Star Alloy, Voltaic Arc and Six Seals.
+
+<img src="images/element-cards.png" alt="Icons of the new cards" width="100%">
+
+### Also in 0.8
+
+- The damage meter is more honest: bolts and waves from items, wounds, reactions, hero moves and helpers have lines of their own. Some of that damage used to be credited to skills.
+- Reactions can be switched off, made stronger or weaker, and the labels above enemies can be hidden: see the Skills tab.
 
 ## New in 0.7
 
@@ -415,7 +499,7 @@ The first three sets drop from item level 1, the last ones from 47. You can **ca
 
 <img src="images/rune-icons.png" alt="All 60 runes" width="100%">
 
-Two or more runes make a **runeword**, which goes onto a legendary item. There are 68 of them, from the simple Heat (+17% fire skill damage, +9% against burning enemies) to long ones worth building a whole outfit around. The full list is open from the start, and a button leaves only the words you already have the runes for.
+Two or more runes make a **runeword**, which goes onto a legendary item. There are 72 of them, from the simple Heat (+17% fire skill damage, +9% against burning enemies) to long ones worth building a whole outfit around. The full list is open from the start, and a button leaves only the words you already have the runes for.
 
 <img src="images/runewords.png" alt="The runes tab" width="100%">
 
@@ -433,7 +517,7 @@ Two or more runes make a **runeword**, which goes onto a legendary item. There a
 
 <img src="images/h-cards.png" alt="Tower cards" width="100%">
 
-On level-up you may now see **tower cards** among the skills, 131 in all: common, rare, exceptional and legendary. They last until the end of the run. On levels 10, 20, 30 and so on all three cards come from the tower. Reroll, ban and blessing work on them too.
+On level-up you may now see **tower cards** among the skills, 143 in all: common, rare, exceptional and legendary. They last until the end of the run. On levels 10, 20, 30 and so on all three cards come from the tower. Reroll, ban and blessing work on them too.
 
 <img src="images/cards.png" alt="Tower cards among the skills on level-up" width="100%">
 
@@ -474,7 +558,7 @@ No luck with drops? Raise the item yourself. Between runs the forge (F8) lifts a
 
 - Tiers V, X and XV open **facets**: extra properties, each stronger than the one before. Don't like them? They can be rerolled.
 - Every legendary belongs to one of eight **houses**: Marduk, Ishtar, Shamash, Sin, Adad, Nergal, Ea, Ninurta. Two, four and six items of one house give bonuses.
-- **74 new legendary properties** join the loot. Hunger of the Abyss gives +0.5% to all damage for 10 seconds with every kill; Icy Verdict gives +40% damage to fully chilled enemies.
+- **82 new legendary properties** join the loot. Hunger of the Abyss gives +0.5% to all damage for 10 seconds with every kill; Icy Verdict gives +40% damage to fully chilled enemies.
 
 <img src="images/h-mutators.png" alt="Run modifiers" width="100%">
 
