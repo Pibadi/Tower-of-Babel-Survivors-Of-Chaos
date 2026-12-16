@@ -1,0 +1,96 @@
+<p align="center"><b>English</b> · <a href="DEVELOPMENT.ru.md">Русский</a></p>
+
+# Babel Forge: development history
+
+How the mod grew from version to version, and what was fixed along the way. What it does today is on the [main page](README.md), what comes next is in the [roadmap](ROADMAP.md).
+
+| Version | Name | Highlights |
+|---|---|---|
+| [1.0](#10-summit-of-babylon) | Summit of Babylon | floors up to the hundredth, eight bosses, 35 skills, hero level up to 200 |
+| [0.9](#09-chaos-gates) | Chaos Gates | rifts with laws, nine places of the tower, companions |
+| [0.8](#08-union-of-elements) | Union of Elements | fifteen reactions, six unions |
+| [0.7](#07-the-caravan) | The Caravan | a bazaar, orders, six mercenaries |
+| [0.6](#06-trials) | Trials | twelve runs with a law of their own, relics |
+| [0.5](#05-gems-and-cards) | Gems and cards | rolled properties, cards in the style of the game |
+| [0.4](#04-guardians-of-the-tiers) | Guardians of the tiers | guardians, forty techniques, the minimap |
+| [0.3](#03-second-language) | Second language | English, the Depths of the Hearth, the Firmament as one tree |
+| [0.2](#02-legacy-of-babylon) | Legacy of Babylon | the first public version |
+| 0.1 | The Forge | never published |
+
+## 1.0: Summit of Babylon
+
+- Floors 22 to 100 in eight belts with laws of their own.
+- Eight lords of the belts, with trophies up to rank five.
+- Six skills and an ultimate for each of the five heroes.
+- Hero levels 100 to 200.
+- Item levels up to 100, and tempering in the forge.
+- Lightning, fangs, shards and other pictures with real depth for skills and bosses.
+- The result window shows the right floor number on high floors.
+- Bag highlighting dims ordinary items less.
+
+## 0.9: Chaos Gates
+
+- The Chaos Gates from floor 12: five laws, five masters, a vow for a bigger reward.
+- Nine places of the tower and the Places and gates tab.
+- Mercenaries walk beside you and fight, friendship has five steps.
+- The merchant, the altar, the wagon and the guardians got looks of their own instead of icons.
+- Ten cards, eight legendary properties, four runewords.
+- The icon on event cards sits exactly in the diamond of the frame.
+- Messages of the mod do not cover the level-up window.
+
+## 0.8: Union of Elements
+
+- Fifteen reactions, six unions, the Elements tab.
+- The Build button on the Evolutions tab, the scribe's advice after a run.
+- Twelve cards, eight legendary properties, four runewords.
+- A more honest damage meter: bolts from items, wounds, reactions, techniques and helpers have lines of their own. Some of that damage used to be credited to skills.
+
+## 0.7: The Caravan
+
+- Caravan trust, a bazaar between runs, orders, 18 goods instead of six.
+- Six mercenaries, the caravan raid, the Five Roads card.
+- The special attack picks its target: the boss first, then guardians and elites.
+- The merchant, the altar and the obelisk open in the same frame as the level-up window.
+- Notifications are smaller, more transparent and run down the right side.
+- The merchant is sure to come at least once if a run lasts longer than four minutes.
+- Properties that ask for gold look at the usual income of the floor: on high floors the old threshold filled up within a minute.
+
+## 0.6: Trials
+
+- Twelve trials with four circles each, twelve relics, a daily trial, records.
+- The mod window is built in the style of the game's windows.
+- Pop-up messages do not cover the boss bar.
+- Fixed: altars, circles and coins on the floor were twice as large as they should be.
+
+## 0.5: Gems and cards
+
+- Every gem has two to four properties with random numbers.
+- Cards of runes, gems, words, nodes and stars in the style of the game.
+- Pictures of gems and runes are twice as large, and the bag does not squeeze them.
+- A plate with the name and version of the mod on the title screen.
+
+## 0.4: Guardians of the tiers
+
+- Six guardians of rare finds, forty techniques in the Soul Hearth, the minimap.
+- The stars of the Firmament got new effects and no longer repeat the tower cards.
+- Sixteen blessings on four new tabs of the altar.
+- The mod's runes and gems appeared in the game's own bag.
+- Golden trail: all ten piles of gold lie there at once and show on the map.
+
+## 0.3: Second language
+
+- English, the Depths of the Hearth, the Firmament as one tree, runes and gems at the blacksmith.
+- The mouse pointer does not hide behind the mod window and the event windows.
+- The Comfort tab opens without errors.
+- "Save mana" really keeps the share you set.
+- Escape closes only the mod window, without opening the game menu under it.
+
+## 0.2: Legacy of Babylon
+
+- Tiers with their own light, 45 sets, runes and runewords, gems, the Firmament, tower cards, nine events.
+
+## 0.1: The Forge
+
+- Fifteen tiers, houses, new legendary properties, modifiers, evolutions, feats, comfort features. This one stayed a draft, and everything in it went into 0.2.
+
+All archives are on the [releases page](../../releases).
