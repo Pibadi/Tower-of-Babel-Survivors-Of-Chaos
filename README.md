@@ -4,13 +4,13 @@
 
 # Babel Forge
 
-Babel Forge is a big content mod for **Tower of Babel: Survivors of Chaos**. In the base game a legendary item is where the road ends. With the mod it is where the road starts: legendaries come in fifteen tiers, and each tier glows on the floor in its own colour. On top of that there are 405 items in 45 sets, runes and runewords, gems, 130 new cards to pick during a run, two hundred stars for every hero and twelve trials with laws of their own.
+Babel Forge is a big content mod for **Tower of Babel: Survivors of Chaos**. In the base game a legendary item is where the road ends. With the mod it is where the road starts: legendaries come in fifteen tiers, and each tier glows on the floor in its own colour. On top of that there are 405 items in 45 sets, runes and runewords, gems, 131 new cards to pick during a run, two hundred stars for every hero, twelve trials with laws of their own and a caravan to trade with.
 
 It still plays like the tower you know: same heroes, same floors, same crowds, just a lot more to chase. The mod keeps its own save and does not change your regular one.
 
 > **The mod speaks English and Russian** and follows the language of the game. Some screenshots below were taken in Russian.
 
-<p align="center"><a href="../../releases/latest"><b>Download version 0.6</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download version 0.7</b></a> · <a href="#installation">How to install</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
 | | Base game | With Babel Forge |
 |---|---|---|
@@ -20,15 +20,17 @@ It still plays like the tower you know: same heroes, same floors, same crowds, j
 | Runes | 24 | 60 more, and 68 runewords |
 | Gems | 7 kinds | 50 more, with 5 qualities and 2 to 4 properties |
 | Hero tree | the Soul Hearth | plus 40 new attacks in the Hearth itself, a constellation and 200 stars of the Firmament |
-| Level-up choice | skills | plus 130 tower cards |
-| Events during a run | none | 15, and guardians that protect rare finds |
+| Level-up choice | skills | plus 131 tower cards, and one of them gives you five to choose from |
+| Events during a run | none | 16, and guardians that protect rare finds |
 | Blessing Altar | 8 tabs | 4 more tabs, 16 blessings |
 | Run rules | floor difficulty | 25 modifiers to choose from |
 | Runs with a special law | none | 12 trials with 4 circles each, 12 relics, a daily trial |
+| Gold of a run | little to spend it on | 18 goods at the merchant, a bazaar, six mercenaries |
 | High-level skills | bigger numbers | 24 evolutions with new behaviour |
 
 ## Contents
 
+- [New in 0.7](#new-in-07): the caravan, a bazaar between runs, orders, six mercenaries, five cards to choose from
 - [New in 0.6](#new-in-06): twelve trials, relics, a daily trial, windows in the style of the game
 - [New in 0.5](#new-in-05): gems with several properties, cards like the game's own, a plate on the title screen
 - [New in 0.4](#new-in-04): tier guardians, new attacks for every hero, the minimap, new blessings
@@ -36,6 +38,95 @@ It still plays like the tower you know: same heroes, same floors, same crowds, j
 - [New in 0.2: Legacy of Babylon](#new-in-02-legacy-of-babylon): tiers with their own light, sets, runes, gems, the Firmament, cards, nine new events
 - [Everything else the mod adds](#everything-else-the-mod-adds): the forge, new legendaries, houses, modifiers, evolutions, feats, comfort
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
+
+## New in 0.7
+
+Version 0.7 is about the **Caravan**. Runs bring plenty of gold, and there was next to nothing to spend it on. Now the wandering merchant remembers what you buy, keeps a bazaar between runs, hands out orders and has people for hire.
+
+<img src="images/h-caravan.png" alt="The Caravan" width="100%">
+
+You will find it all on the new Caravan tab of the mod window (F8).
+
+<img src="images/caravan-tab.png" alt="Caravan trust and the bazaar" width="100%">
+
+- **The bazaar.** Six lots, fresh after every run: runes, gems, a legendary of a known house up to tier X, a card or Sparks. Like something but short on gold? Hold one lot and it waits for you at the same price.
+- **Delivery.** A courier brings the item or the card at the start of your next run.
+- **Orders.** Three out of sixteen are always on the board: break two guardian seals, win without buying anything, fend off a raid. Each pays trust and a rune or a gem. Don't like one? Replace it for gold.
+- **Prices.** They follow your average income over the last ten runs, so they make sense on floor 3 and in Chaos alike.
+
+Trust grows with purchases, orders and raids you fend off. Every rank adds 3% to your discount and unlocks new goods.
+
+| Rank | Trust | What it unlocks |
+|---|---|---|
+| I | 100 | Ban Seal, Blessing Chalice, Drover's Boots |
+| II | 300 | Caravan Whetstone and Travelling Cloak |
+| III | 700 | A fourth place at the counter, Finder's Lantern and Elite Call |
+| IV | 1400 | The Hourglass and Treasure Map |
+| V | 2500 | Phoenix Feather |
+
+<img src="images/h-shop.png" alt="The merchant's counter" width="100%">
+
+The merchant now has eighteen goods instead of six, and the shop no longer closes after the first purchase, so take as many as you can afford. Nothing catches your eye? Ask for other goods, but the price of asking doubles every time.
+
+<img src="images/caravan-shop-ru.png" alt="The wandering merchant's shop" width="100%">
+
+| Goods | What you get |
+|---|---|
+| **Reroll Scroll** | Three skill rerolls |
+| **Magnet Orb** | For ten seconds all experience and gold fly to you |
+| **Caravan Whetstone** | 15% more damage until the end of the run |
+| **Travelling Cloak** | 12% less damage taken until the end of the run |
+| **Finder's Lantern** | Item tier luck is 1.5 times higher |
+| **Elite Call** | Elites appear 1.5 times more often |
+| **The Hourglass** | 25% more experience |
+| **Treasure Map** | A guarded chest appears nearby |
+| **Phoenix Feather** | One extra revival |
+
+A price is a share of the gold you have collected during the run, so expensive things stay expensive on any floor.
+
+<img src="images/caravan-icons.png" alt="Goods and people of the caravan" width="100%">
+
+<img src="images/h-men.png" alt="Six mercenaries" width="100%">
+
+Before a run you can hire one companion. They stay for a single run and do a single job.
+
+| Mercenary | What they do |
+|---|---|
+| **Erra**, loot gatherer | Pickup radius is 60% larger, and every 45 seconds all experience and gold are pulled to you |
+| **Ninsun**, healer | While health is below 60%, restores 1.5% per second |
+| **Adad**, elite archer | Every two seconds shoots a nearby boss, guardian or elite |
+| **Lugal**, shield bearer | Every 10 seconds takes a hit on the shield: you receive a third of the damage |
+| **Nabu**, event cartographer | Events come a quarter more often, the first one after just a minute |
+| **Tamkar**, bookkeeper | 25% more gold, and merchant goods are 10% cheaper |
+
+<img src="images/caravan-men-ru.png" alt="Mercenaries on the Caravan tab" width="100%">
+
+Mercenaries do not go on trials: the conditions there are the same for everyone.
+
+<img src="images/h-raid.png" alt="Caravan raid" width="100%">
+
+A new event, the sixteenth. For a minute and a half raiders march on the wagon in waves. If it survives, the caravan gives you one item for free.
+
+<img src="images/caravan-raid.png" alt="Guarding the wagon" width="100%">
+
+<img src="images/caravan-rescued.png" alt="Free goods from the rescued caravan" width="100%">
+
+<img src="images/h-five.png" alt="Five Roads" width="100%">
+
+A new legendary tower card. Take Five Roads, and until the end of the run every level-up offers five cards instead of three. The two outer ones always come from the tower.
+
+<img src="images/five-roads-ru.png" alt="Five cards on level-up" width="100%">
+
+<img src="images/h-aim.png" alt="The special attack picks its target" width="100%">
+
+With "Automatic special attack" on, the hero now decides whom to hit: the boss first, then a guardian, a marked beast or the bounty hunter, then elites, and only after that the nearest enemies. If the strike would reach nobody, the hero waits and saves mana. The button works as before.
+
+### Also in 0.7
+
+- The merchant, the altar and the obelisk open in the same frame as the level-up window.
+- Notifications are smaller and more transparent, and they no longer sit on top of the fight: they run down the right side.
+- The merchant is sure to come at least once if a run lasts longer than four minutes.
+- Properties and cards that ask for gold now look at the usual income of the floor. On high floors the old threshold used to fill up within a minute.
 
 ## New in 0.6
 
@@ -342,7 +433,7 @@ Two or more runes make a **runeword**, which goes onto a legendary item. There a
 
 <img src="images/h-cards.png" alt="Tower cards" width="100%">
 
-On level-up you may now see **tower cards** among the skills, 130 in all: common, rare, exceptional and legendary. They last until the end of the run. On levels 10, 20, 30 and so on all three cards come from the tower. Reroll, ban and blessing work on them too.
+On level-up you may now see **tower cards** among the skills, 131 in all: common, rare, exceptional and legendary. They last until the end of the run. On levels 10, 20, 30 and so on all three cards come from the tower. Reroll, ban and blessing work on them too.
 
 <img src="images/cards.png" alt="Tower cards among the skills on level-up" width="100%">
 

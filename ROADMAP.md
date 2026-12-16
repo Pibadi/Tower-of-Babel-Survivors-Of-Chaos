@@ -2,7 +2,7 @@
 
 # Babel Forge: roadmap
 
-What comes after 0.6. Each update has one big theme and a handful of things you will notice in play.
+What comes after 0.7. Each update has one big theme and a handful of things you will notice in play.
 
 This is a plan, not a promise. Things may move between versions, change shape or be dropped if they do not play well. There are no dates.
 
@@ -14,6 +14,7 @@ This is a plan, not a promise. Things may move between versions, change shape or
 | 0.4 | Guardians of the tiers | **released**: guardians of rare finds, 40 new attacks in the Hearth, a new Firmament, new blessings, the minimap |
 | 0.5 | Gems and cards | **released**: gems with two to four properties, cards and frames in the style of the game, a plate on the title screen |
 | 0.6 | Trials | **released**: twelve runs with a law of their own, four circles, relics, a daily trial, windows in the style of the game |
+| 0.7 | The Caravan | **released**: trust and a bazaar, 18 goods at the merchant, orders, six mercenaries, caravan raids, five cards to choose from |
 
 ## 0.2: Legacy of Babylon (released)
 
@@ -35,9 +36,14 @@ The details are on the [mod page](README.md#new-in-05).
 
 The details are on the [mod page](README.md#new-in-06).
 
+## 0.7: The Caravan (released)
+
+The details are on the [mod page](README.md#new-in-07).
+
 ## Next
 
-- **Balance of the trials and high floors.** Circles III and IV first: tell me in [Issues](../../issues) how they play for you.
+- **Caravan prices.** If the bazaar or the mercenaries feel too cheap or too expensive, tell me which floor you play on.
+- **Balance of the trials and high floors.** Circles III and IV: tell me in [Issues](../../issues) how they play for you.
 - Support for a new version of the game, if one comes out.
 - The next update has no theme yet. If something is missing, suggest it.
 
