@@ -6,6 +6,7 @@ How the mod grew from version to version, and what was fixed along the way. What
 
 | Version | Name | Highlights |
 |---|---|---|
+| [1.2](#12-the-path-of-greed) | The Path of Greed | Broker tabs, a Firmament of eight constellations, the Stargazer |
 | [1.1](#11-the-pact-with-greed) | The Pact with Greed | choice and rerolls for Final Greed, gems from storage, setup window |
 | [1.0](#10-summit-of-babylon) | Summit of Babylon | floors up to the hundredth, eight bosses, 35 skills, hero level up to 200 |
 | [0.9](#09-chaos-gates) | Chaos Gates | rifts with laws, nine places of the tower, companions |
@@ -17,6 +18,14 @@ How the mod grew from version to version, and what was fixed along the way. What
 | [0.3](#03-second-language) | Second language | English, the Depths of the Hearth, the Firmament as one tree |
 | [0.2](#02-legacy-of-babylon) | Legacy of Babylon | the first public version |
 | 0.1 | The Forge | never published |
+
+## 1.2: The Path of Greed
+
+- The Greed Broker got tabs: take two pact results at once, move a legendary property from item to item, orders for warped floors, and a stake on the two-boss Arena.
+- The Firmament is rebuilt: eight constellations instead of twenty branches, two of them each hero's own, stars for 1, 2 and 3 points, guiding stars with a price. There are half as many points, and the whole sky costs 168. Points you spent come back on the first start.
+- Stars got their own properties and icons: they no longer repeat the cards and the Soul Hearth.
+- A Stargazer in the camp opens the Firmament. Lines in the sky and in the Hearth depths fill with a teal bar, like in the Soul Hearth.
+- Gems in the bag lie by kind, and weak ones can be sold at once.
 
 ## 1.1: The Pact with Greed
 

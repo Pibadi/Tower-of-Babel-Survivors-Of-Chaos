@@ -28,7 +28,7 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 | Legendary properties | the game's own | 90 more |
 | Runes | 24 | 60 more, and 76 runewords |
 | Gems | 7 kinds | 50 more, with 5 qualities and 2 to 4 properties |
-| Hero tree | the Soul Hearth | plus 40 new attacks in the Hearth itself and 200 stars of the Firmament |
+| Hero tree | the Soul Hearth | plus 40 new attacks in the Hearth itself and a Firmament of eight constellations |
 | Level-up choice | skills | plus 153 tower cards, and one of them gives you five to choose from |
 | High-level skills | bigger numbers | 24 evolutions with new behaviour |
 | Skills of different elements together | nothing | 15 reactions and 6 unions |
@@ -214,13 +214,20 @@ The points are separate from the game's: one for every floor, every win and ever
 
 <img src="images/hearth.png" alt="The Steel Storm branch in the Soul Hearth" width="100%">
 
-<img src="images/h-stars.png" alt="Two hundred stars" width="100%">
+<img src="images/h-stars.png" alt="Eight constellations" width="100%">
 
-Every hero has a Firmament: 14 shared branches and 6 paths of the hero's own. The Warrior has the Smith, the Berserker, the Guard, the Axe, the Warlord and the Mountain. Stars have three levels, and at the end of each branch waits a guiding star, which usually changes the fight itself and not just a number.
+The Firmament is eight constellations around the hero: six shared ones (Blade, Shield, Wind, Blood, Sorcery, Luck) and two of each hero's own. The Warrior has the Anvil and the Lion, the Wizard the Comet and the Hoarfrost, the Hunter the Falcon and the Wolf, the Fighter the Crane and the Dragon, the Skull Crusher the Bear and the Skulls. The inner orbit leads to any constellation, and bridges join the neighbouring ones.
 
-Stars give strength that grows during the run and changes to the run itself: how often events come, how lucky your finds are, how strong your runewords get. Points come from floors, wins and feats, and moving them around is free.
+<img src="images/sky-tree.png" alt="The Firmament: the orbit and the constellations around the hero" width="100%">
 
-<img src="images/heaven.png" alt="The Firmament: twenty branches around the hero" width="100%">
+- A **small star** costs 1 point, a **bright** one 2, a **guiding** one 3. Guiding stars are strong, but each has a price: the Glass Blade hits harder and leaves the hero frailer. Guiding stars of neighbouring constellations cannot burn together.
+- Stars give what neither the cards nor the Hearth have: strength that grows from kills, elites, guardians and levels, luckier finds, and events that fire on their own.
+- Points come from floors, wins and feats, one each. The whole sky costs 168 points, so you always choose where to go.
+- When you light a star, a teal bar runs along the line to it, the star flares, and the name of the constellation turns gold.
+
+<img src="images/stargazer-camp.png" alt="The Stargazer and his armillary sphere in the camp" width="100%">
+
+A **Stargazer** with a glowing armillary sphere stands in the camp: walk up to him to open the Firmament. The button in the Soul Hearth is still there.
 
 <img src="images/h-blessings.png" alt="Sixteen blessings" width="100%">
 
@@ -313,7 +320,7 @@ Runes and gems lie in the game's own bag, right after the native ones. You put t
 
 <img src="images/smith.png" alt="Babylonian gems on the blacksmith's page" width="100%">
 
-**The game's own gems and runes** are easy to find now. There is a property filter under the bag and the storage, and the blacksmith can see gems in storage: click one and it is ready to be set. Runes for a rune word come from storage by themselves.
+**The game's own gems and runes** are easy to find now. There is a property filter under the bag and the storage, and the blacksmith can see gems in storage: click one and it is ready to be set. Runes for a rune word come from storage by themselves. Identical gems lie next to each other in the bag, and the extras can go at once: the "Sell below 30, 50 and 70 %" buttons under the bag sell ordinary gems below the chosen quality. Set and locked gems are left alone.
 
 <img src="images/h-forge.png" alt="The Forge" width="100%">
 
@@ -335,6 +342,13 @@ After floor 21 Final Greed empowers an item once and blindly. A **Broker** now s
 - The pact also works on an item that already got a bad roll from Final Greed.
 
 <img src="images/pact.png" alt="The pact window with three results to choose from" width="100%">
+
+After floor 21 the Broker has four tabs:
+
+- **Pact.** You can now take **both** of two results you like, for two more essences.
+- **Transfer.** A legendary property moves from an item you do not need to an item of the same kind, and keeps its tier. The donor can come from the bag or from storage.
+- **Orders.** Three orders for warped floors: win there, clear one without dying, kill enough monsters. The reward is Greed essences, Sparks, and sometimes a pact seal, which is a free reroll.
+- **Stake.** Put 1 to 3 essences on your next two-boss Arena. The bosses get tougher, but a win pays two, three or four times the essences, and a stake of three adds a legendary gem.
 
 ## The run
 

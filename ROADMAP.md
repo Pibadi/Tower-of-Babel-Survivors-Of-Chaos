@@ -2,13 +2,14 @@
 
 # Babel Forge: roadmap
 
-What may come after 1.1. What is already there is on the [main page](README.md) and in the [development history](DEVELOPMENT.md).
+What may come after 1.2. What is already there is on the [main page](README.md) and in the [development history](DEVELOPMENT.md).
 
 This is a plan, not a promise. Things may move between versions, change shape or be dropped if they do not play well. There are no dates.
 
 ## Next
 
-- **The Path of Greed.** What opens after floor 21: caravan orders for warped floors, a pact before the two-boss Arena, moving a legendary property from item to item. The theme is settled, the contents may still change.
+- **Ordering an item from the caravan.** Pick the kind, the house and the weapon speed and get the item a couple of runs later: a forum request about good bases that almost never drop.
+- **The Firmament and Arena stakes.** If one constellation beats all the others or a stake does not pay off, tell us which hero and which floor.
 - **Floors 70 to 100.** They are calculated but have not been through long play yet. If a lord of a belt is too easy or cannot be beaten, tell me the floor and your hero.
 - **New skills.** If one of them beats all the others, or you never notice it in a fight, tell me which.
 - **Companions and gates.** If a companion feels useless or a gate master too easy, tell me which floor it was.
