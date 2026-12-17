@@ -313,6 +313,8 @@ Runes and gems lie in the game's own bag, right after the native ones. You put t
 
 <img src="images/smith.png" alt="Babylonian gems on the blacksmith's page" width="100%">
 
+**The game's own gems and runes** are easy to find now. There is a property filter under the bag and the storage, and the blacksmith can see gems in storage: click one and it is ready to be set. Runes for a rune word come from storage by themselves.
+
 <img src="images/h-forge.png" alt="The Forge" width="100%">
 
 No luck with drops? Raise the item yourself. Between runs the forge (F8) lifts an item's tier for **Sparks** and gold, always and without risk. Sparks come from runs, feats and breaking down spare items.
@@ -320,6 +322,19 @@ No luck with drops? Raise the item yourself. Between runs the forge (F8) lifts a
 - Tiers V, X and XV open **facets**: extra properties, each stronger than the one before. Don't like them? They can be rerolled.
 - Every legendary belongs to one of eight **houses**: Marduk, Ishtar, Shamash, Sin, Adad, Nergal, Ea, Ninurta. Two, four and six items of one house give bonuses.
 - **90 new legendary properties** join the loot. Hunger of the Abyss gives +0.5% to all damage for 10 seconds with every kill; Double Response sometimes repeats an elemental reaction.
+
+<img src="images/h-pact.png" alt="The Pact with Greed" width="100%">
+
+After floor 21 Final Greed empowers an item once and blindly. A **Broker** now stands near the game's own Greed advisor and does the same work by contract.
+
+<img src="images/pact-camp.png" alt="Greed's Broker and her scales in the camp" width="100%">
+
+- For three essences you see **three results** and take one. None of them is empty.
+- Not what you hoped for? **Reroll**, up to five times. Mark the result you want: each reroll makes it more likely, and the fifth one brings it for sure.
+- Changed your mind? Sparks turn the item back to what it was before Greed.
+- The pact also works on an item that already got a bad roll from Final Greed.
+
+<img src="images/pact.png" alt="The pact window with three results to choose from" width="100%">
 
 ## The run
 
@@ -605,7 +620,7 @@ A round map in the corner shows enemies, elites, bosses, events, places and good
 <img src="images/h-comfort.png" alt="Comfort" width="100%">
 
 - **Damage meter** in battle: how much each skill, reaction or companion has dealt.
-- **Smart special attack**: the hero goes for the boss first, then guardians and elites, and saves mana if nobody is in reach.
+- **Smart special attack** for all five heroes: the boss first, then guardians and elites, and mana is saved if nobody is in reach. The mod knows how far the attack goes on every branch of the Soul Tree.
 - Run speed, item locks, property quality in percent, highlighting of good items, sorting.
 - Less camera shake, fewer flashes and dimmer effects, short damage numbers.
 - Favourite skills show up more often, unwanted ones can be removed.
@@ -637,18 +652,22 @@ Keys can be changed in `BepInEx\config\babelforge.cfg`.
 ## Installation
 
 1. Close the game.
-2. Download `BabelForge-1.0.0.zip` from the [releases page](../../releases/latest) and unpack it anywhere.
-3. Run `Install.cmd`. It finds the game in Steam, checks its version, backs up your saves and adds the BepInEx loader with the mod. The game's own files are not changed.
-4. Start the game from Steam. The first start takes a minute or two: the loader prepares its files and downloads the Unity libraries from the BepInEx site once, so you need to be online.
+2. Download `BabelForge-1.1.0.zip` from the [releases page](../../releases/latest) and unpack all of it anywhere.
+3. Double-click `Install.cmd`. A window opens and usually finds the game by itself. Press **Install the mod**.
+4. Press **Start the game**. The first start takes a minute or two: the loader prepares its files and downloads the Unity libraries from the BepInEx site once, so you need to be online.
 5. Press **F8** in the game.
 
-If the game is not found, point to it: `Install.cmd -GamePath "D:\Games\Tower of Babel"`.
+<p align="center"><img src="images/install-window.png" alt="The setup window" width="560"></p>
 
-To update, run `Install.cmd` from the new version: your progress and settings stay.
+**The window did not find the game?** Press "Find the game…" and pick the file `Tower Of Babel.exe`. Where it is: in Steam right-click the game, Manage, Browse local files.
+
+**Windows says "Windows protected your PC"?** That happens to downloaded files without a paid signature. Press "More info", then "Run anyway".
+
+Your saves are backed up to `Documents\BabelForge` first. The game's own files are not changed. To update, run `Install.cmd` from the new version: your progress and settings stay. Without the window: `Install.cmd -GamePath "D:\Games\Tower of Babel"`.
 
 ## Removal
 
-Close the game and run `Uninstall.cmd`. The game folder goes back to what it was before. The mod's save stays in case you return; `Uninstall.cmd -RemoveProfile` removes it as well (a copy goes to `Documents\BabelForge`).
+Close the game and run `Uninstall.cmd`, then press "Remove the mod". The game folder goes back to what it was before. The mod's save stays in case you return; `Uninstall.cmd -RemoveProfile` removes it as well (a copy goes to `Documents\BabelForge`).
 
 ## Good to know
 

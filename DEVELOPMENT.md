@@ -6,6 +6,7 @@ How the mod grew from version to version, and what was fixed along the way. What
 
 | Version | Name | Highlights |
 |---|---|---|
+| [1.1](#11-the-pact-with-greed) | The Pact with Greed | choice and rerolls for Final Greed, gems from storage, setup window |
 | [1.0](#10-summit-of-babylon) | Summit of Babylon | floors up to the hundredth, eight bosses, 35 skills, hero level up to 200 |
 | [0.9](#09-chaos-gates) | Chaos Gates | rifts with laws, nine places of the tower, companions |
 | [0.8](#08-union-of-elements) | Union of Elements | fifteen reactions, six unions |
@@ -16,6 +17,16 @@ How the mod grew from version to version, and what was fixed along the way. What
 | [0.3](#03-second-language) | Second language | English, the Depths of the Hearth, the Firmament as one tree |
 | [0.2](#02-legacy-of-babylon) | Legacy of Babylon | the first public version |
 | 0.1 | The Forge | never published |
+
+## 1.1: The Pact with Greed
+
+- Greed's Broker in the camp after floor 21: three results to choose from, up to five rerolls, a wanted result, and a way to undo it all.
+- A gem filter by property under the bag and the storage. The blacksmith sees gems in storage, and runes for a rune word come by themselves.
+- Setup in a window: it looks for the game in every Steam library and lets you pick the folder. Before, if the game was not found, setup just ended with an error.
+- Automatic special attack. The mod misjudged how far the attack goes for the wizard, warrior, fighter, hunter and skullcrusher on some Soul Tree branches and waited for enemies to come close. Reach is now worked out for every branch.
+- A wizard with instant mana recovery now uses it with the automatic attack too.
+- New setting "Wait for an enemy in reach": turn it off if you want the attack to fire more often.
+- The forge, gems and the pact now save items to disk at once while you are in the camp. Before, closing the game right after a change could lose it.
 
 ## 1.0: Summit of Babylon
 
