@@ -14,7 +14,7 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 
 <p align="center"><a href="../../releases/latest"><b>Download Babel Forge</b></a> · <a href="#installation">How to install</a> · <a href="DEVELOPMENT.md">Development history</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
-<img src="images/wrath.png" alt="Wrath of Gilgamesh: golden swords fall from the sky" width="100%">
+<img src="images/humbaba.png" alt="Fighting Humbaba, master of the Cloud Bridges" width="100%">
 
 | | Base game | With Babel Forge |
 |---|---|---|
@@ -38,7 +38,7 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 | A rift during a run | none | the Chaos Gates: 5 laws and 5 masters |
 | Gold of a run | little to spend it on | 18 goods, a bazaar and six mercenaries who fight beside you |
 | Runs with a special law | none | 12 trials with 4 circles each, 12 relics, a daily trial |
-| Run rules | floor difficulty | 25 modifiers to choose from |
+| Run rules | floor difficulty | 25 modifiers to choose from, and enemies that answer to your strength |
 | Blessing Altar | 8 tabs | 4 more tabs, 16 blessings |
 
 ## Contents
@@ -94,7 +94,7 @@ At the end of every belt waits its lord with a fighting style of their own. They
 | 90 | **Erra**, the Black Sun | Burns everything around: the only safe place is right next to him | Shard of the Sun |
 | 100 | **Marduk**, crown of Babylon | Knows the moves of all the lords and never repeats one twice in a row | Crown of Babylon |
 
-<img src="images/stargazer.png" alt="Fighting Sin, stargazer of the Observatory" width="100%">
+The danger circles, the explosions and the health bar in these fights are the game's own, and a blow lands exactly where the circle is drawn.
 
 <img src="images/h-mastery.png" alt="Hero level up to 200" width="100%">
 
@@ -268,9 +268,7 @@ From level 20 the **ultimate** starts to charge with your kills. When it is full
 | **Chain of Curses** | A curse leaps between up to five enemies | 4 s | Blight of the Bloodline |
 | **Gates of the Dead** | Gates open under an enemy, drag others in and tear them apart | ultimate | — |
 
-<img src="images/eight-gates.png" alt="Eight Gates, the Fighter's ultimate" width="100%">
-
-<img src="images/storm-chain.png" alt="The Wizard's Storm Chain and Crystal Ridge" width="100%">
+<img src="images/prism.png" alt="The Wizard's Prism: beams of light sweep the floor" width="100%">
 
 <img src="images/h-techniques.png" alt="Forty hero techniques" width="100%">
 
@@ -307,7 +305,6 @@ The Firmament is eight constellations around the hero: six shared ones (Blade, S
 - Points come from floors, wins and feats, one each. The whole sky costs 168 points, so you always choose where to go.
 - When you light a star, a teal bar runs along the line to it, the star flares, and the name of the constellation turns gold.
 
-<img src="images/stargazer-camp.png" alt="The Stargazer and his armillary sphere in the camp" width="100%">
 
 A **Stargazer** with a glowing armillary sphere stands in the camp: walk up to him to open the Firmament. The button in the Soul Hearth is still there.
 
@@ -468,12 +465,12 @@ There are six elements: steel, fire, ice, lightning, light and darkness. When tw
 | Reaction | Elements | What happens |
 |---|---|---|
 | **Red-Hot Shards** | steel and fire | Shards hit the three nearest enemies for 60% of the hit each |
-| **Split** | steel and ice | An icy wave for 45% of the hit that chills everyone nearby |
+| **Split** | steel and ice | An icy wave for 45% of the hit that chills everyone nearby. Beyond the fifth target the damage is shared |
 | **Lightning Rod** | steel and lightning | The enemy draws lightning for three seconds, six bolts for 30% each |
 | **Punishment** | steel and light | One more hit for 80%, twice as strong against elites, guardians and bosses |
 | **Opened Wound** | steel and darkness | Half of the damage taken over the next second is repeated |
 | **Steam** | fire and ice | A cloud for three seconds: it burns, and enemies inside deal 30% less damage |
-| **Explosion** | fire and lightning | The widest wave: 60% of the hit within four metres |
+| **Explosion** | fire and lightning | The widest wave: 60% of the hit within four metres. Beyond the fifth target the damage is shared |
 | **Wildfire** | fire and light | The fire jumps to eight neighbours |
 | **Ashes** | fire and darkness | If the enemy dies within three seconds, it explodes |
 | **Superconductor** | ice and lightning | For four seconds the enemy takes 25% more damage from skills |
@@ -719,9 +716,9 @@ A new mix of law, modifiers and cards every day, the same for every player. It w
 
 <img src="images/h-native.png" alt="Windows made of the game itself" width="100%">
 
-Everything lives in one window under F8, and it looks like the game's own windows. Almost all of it can be tuned: odds, difficulty, event pace, gold and experience. Whole parts of the mod can be switched off with a single tick.
+Everything lives in one window under F8, and it looks like the game's own windows. Almost all of it can be tuned: odds, difficulty, event pace, gold and experience. Whole parts of the mod can be switched off with a single tick. The window has five sections: Hero, Items, Tower, Camp and Settings.
 
-<img src="images/window-native.png" alt="Mod settings" width="100%">
+**The Tower's answer.** The finds of the mod make a hero several times stronger, so the tower answers: the stronger they made you, the tougher the enemies get towards the end of a run. The Difficulty tab has three settings. "Calm" keeps enemies as they are in the game, "normal" is the default, "harsh" is for those who want to earn every floor. Trials are not affected.
 
 <img src="images/h-map.png" alt="Minimap" width="100%">
 

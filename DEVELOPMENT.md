@@ -6,6 +6,7 @@ How the mod grew from version to version, and what was fixed along the way. What
 
 | Version | Name | Highlights |
 |---|---|---|
+| [1.4](#14-the-towers-own-look) | The Tower's Own Look | redrawn bosses, skills and people, living figures, the Tower's answer, honest luck |
 | [1.3](#13-nightmares-of-babylon) | Nightmares of Babylon | Ascension after level 100, nightmare lords and relics, the Chronicler |
 | [1.2](#12-the-path-of-greed) | The Path of Greed | Broker tabs, a Firmament of eight constellations, the Stargazer |
 | [1.1](#11-the-pact-with-greed) | The Pact with Greed | choice and rerolls for Final Greed, gems from storage, setup window |
@@ -19,6 +20,19 @@ How the mod grew from version to version, and what was fixed along the way. What
 | [0.3](#03-second-language) | Second language | English, the Depths of the Hearth, the Firmament as one tree |
 | [0.2](#02-legacy-of-babylon) | Legacy of Babylon | the first public version |
 | 0.1 | The Forge | never published |
+
+## 1.4: The Tower's Own Look
+
+No new content this time: everything that was already there was brought closer to the game, and the balance was measured in test runs.
+
+- Bosses, hero skills, guardians, mercenaries and camp folk were redrawn with heavy ink outlines, hatching and muted colours. Figures breathe, walk and wind up before a blow.
+- Danger circles, explosions, lava and the boss health bar come from the game itself. The floor is drawn at an angle, so danger zones are ovals now, and the blow matches what you see.
+- The Tower's answer: in the build we measured, the mod made enemies die 7 to 8 times faster, and the second half of a run was empty. Enemies now get tougher towards the end of a run, with three settings.
+- Luck is honest. "Four times more often" used to mean sixteen times for tier XV. Now it means four, and tier XV is rarer. Legendaries at the bazaar cost more.
+- Elemental reactions gave half of all damage in a crowd. A wave is now shared beyond the fifth target, and all reactions together have a ceiling.
+- The mod window has five sections, the damage meter no longer covers skill cooldowns, messages no longer cover window titles.
+- Fixed: nightmares were black and white; guardians and lords could stop attacking after a death in their zone; one error switched off part of the mod until restart; spent Sparks could come back after a crash.
+- The mod profile is backed up once a day, and if a game update switches the mod off, a message says that the progress is safe.
 
 ## 1.3: Nightmares of Babylon
 
