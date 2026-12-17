@@ -19,8 +19,9 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 | | Base game | With Babel Forge |
 |---|---|---|
 | Tower floors | 21 | 100, in eight belts with laws of their own |
-| Bosses | the game's own | 8 more, the lords of the belts, each with a trophy |
+| Bosses | the game's own | 8 more, the lords of the belts, each with a trophy; all 13 lords can be woken as nightmares |
 | Hero level in a run | up to 99 | up to 200 |
+| After level 100 | nothing | Ascension: 10 paths, each with its own 24 stars and ultimate |
 | Item level | up to 60 | up to 100 |
 | Hero skills | shared by everyone | 6 more of their own for each hero, and an ultimate |
 | Tiers of a legendary item | one | 15, each with its own light |
@@ -32,7 +33,7 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 | Level-up choice | skills | plus 153 tower cards, and one of them gives you five to choose from |
 | High-level skills | bigger numbers | 24 evolutions with new behaviour |
 | Skills of different elements together | nothing | 15 reactions and 6 unions |
-| Events during a run | none | 16, and guardians that protect rare finds |
+| Events during a run | none | 21, and guardians that protect rare finds |
 | Places on the floor | the game's own | nine more: a forge, a well, a library and others |
 | A rift during a run | none | the Chaos Gates: 5 laws and 5 masters |
 | Gold of a run | little to spend it on | 18 goods, a bazaar and six mercenaries who fight beside you |
@@ -43,11 +44,12 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 ## Contents
 
 - [The summit](#the-summit): floors up to the hundredth, eight bosses, hero and item levels
+- [Nightmares and Ascension](#nightmares-and-ascension): ten paths after level 100, nightmare lords and relics, the Chronicler
 - [Heroes](#heroes): skills, Hearth techniques, the Firmament, blessings
 - [Loot](#loot): fifteen tiers, sets, runes, gems, the forge
 - [The run](#the-run): tower cards, evolutions, elemental reactions
 - [What you meet on the floor](#what-you-meet-on-the-floor): places, events, guardians, the Chaos Gates
-- [The caravan](#the-caravan): the merchant, the bazaar, companions
+- [The caravan](#the-caravan): the merchant, the bazaar, companions, ordering an item
 - [Trials](#trials): twelve laws, relics, modifiers
 - [Comfort](#comfort): minimap, damage meter, advice, windows in the style of the game
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
@@ -105,6 +107,86 @@ The higher the floor, the higher the level of your finds: 45 to 51 on floor 30, 
 You do not have to part with an item you love: **tempering** in the forge raises its level for Sparks, one step at a time. The limit is what drops on the floors you have opened.
 
 <img src="images/temper.png" alt="Tempering an item in the forge" width="100%">
+
+## Nightmares and Ascension
+
+The tower does not end at the hundredth floor. Ten paths of Ascension, nightmare versions of every lord and a Chronicler who remembers everything you met are waiting there.
+
+<img src="images/h-ascension.png" alt="Ascension: ten paths" width="100%">
+
+When a hero first reaches level 100, a choice opens: every hero has two paths. Every 5 levels above the hundredth give a path point, up to 20 points by level 200.
+
+| Hero | Path | The path's ultimate |
+|---|---|---|
+| Warrior | **Warlord**: banners over the field and a ghost legion behind him | Ghost Legion |
+| Warrior | **Executioner**: a wounded enemy is already dead, he just does not know it yet | Verdict |
+| Wizard | **Archmage**: fire, ice and storm obey one voice | Elemental Storm |
+| Wizard | **Abyss Lord**: time grows thick, and everything falls into a black star | Black Star |
+| Hunter | **Beastmaster**: the pack follows the trail, and the mark keeps the prey from running | Wild Pack |
+| Hunter | **Shadow Archer**: the shot comes out of the shadows and goes right through | Hundred Shadows |
+| Fighter | **Thunder Fist**: every blow answers with thunder | Sky Hammer |
+| Fighter | **Wind Master**: a step lighter than a feather, a blow faster than a whirlwind | Eye of the Hurricane |
+| Skullcrusher | **Berserker**: the closer death is, the harder the blow | Blood Tornado |
+| Skullcrusher | **Bone Lord**: bones rise as a shield, the dead rise as an army | Bone Throne |
+
+<img src="images/path-icons.png" alt="Crests of the ten paths" width="100%">
+
+- Each path has its own sky of three branches, 24 stars in all: small stars cost 1 point, bright ones 2, guiding ones 3. The whole tree costs 36 points and you get 20, so you pick a branch.
+- The path's sky opens as a second tab at the Stargazer, next to the Firmament.
+- The path's ultimate replaces the hero's old ultimate.
+- You can see the path in battle: a halo in the path's colour burns under the hero, and its signs circle around.
+- You can change the path at the Stargazer for 10 nightmare essences. The stars of the old path are remembered and light up again if you return to it.
+
+<img src="images/ascent-tree.png" alt="The Archmage's sky: three branches around the crest" width="100%">
+
+<img src="images/path-stars.png" alt="Star icons of the Archmage" width="100%">
+
+<img src="images/ascent-ult.png" alt="Elemental Storm, the Archmage's ultimate" width="100%">
+
+<img src="images/h-nightmares.png" alt="Nightmare lords" width="100%">
+
+A **Herald of Nightmares** now stands in the camp. She can wake any of the 13 lords you have already beaten: the eight lords of the belts and the five masters of the Chaos Gates. A nightmare has five levels, and each one opens when you win the one before.
+
+<img src="images/herald.png" alt="The Herald of Nightmares window" width="100%">
+
+- The woken lord waits on his floor or behind his gates. He is tougher and hits harder: one and a half times the life at level I, three and a half times at level V, and up to twice the damage.
+- The fight has three phases. In each phase the lord takes new moves from the game's own bosses: lava, an ice beam, lightning spears, falling rocks, a skull beam. Red circles light up on the ground before a strike.
+- While the fight lasts, the final boss's music plays and the edges of the screen fill with red.
+- A win gives nightmare essences and a legendary item with a **relic**: a property you will not find anywhere else. At level IV a second relic may drop, at level V it always does.
+
+<img src="images/nightmare-fight.png" alt="The nightmare of Humbaba: falling rocks and circles" width="100%">
+
+<img src="images/relic-icons.png" alt="Thirteen relics" width="100%">
+
+| Lord | Relic | What it does |
+|---|---|---|
+| Humbaba | **Root of Humbaba** | Every 10 seconds a wave hits all enemies within 5.5 m; standing still, you take 15% less damage |
+| Gugalanna | **Horn of Gugalanna** | After 5 seconds on the move, your next hit explodes for 250% on everyone near |
+| Ereshkigal | **Echo of the Queen** | Every seventh hit of the hero is repeated in full |
+| Bashmu | **Salt Scale** | Every third hit chills the enemy; chilled enemies take 35% more damage |
+| Sin | **Eye of Sin** | Every 12 seconds, 800% damage to the toughest enemy nearby |
+| Ninurta | **Anvil of Ninurta** | Crits are 50% stronger, and now and then a crit gives a Spark |
+| Erra | **Crown of Erra** | Burns everything around the hero every second |
+| Marduk | **Tablet of Marduk** | +1% to all damage for each nightmare level you have taken, up to 40 |
+| Kingu | **Weight of Kingu** | +40% against bosses and elites, less damage from enemies close by |
+| Mummu | **Resonance of Mummu** | Every 5 seconds a skill fires by itself; skills hit 20% harder |
+| Nergal | **Cup of Nergal** | Every 10 kills heal you; at low health you deal 60% more damage |
+| Isimud | **Scales of Isimud** | Every 8 seconds: either +50% damage or 35% less damage taken |
+| Pazuzu | **Feather of Pazuzu** | A dodge strikes six enemies with lightning |
+
+<img src="images/h-chronicler.png" alt="The Chronicler" width="100%">
+
+The **Chronicler** stands by the bookcase in the camp with a floating book. His Chronicle has six tabs: lords and guardians, sets, runewords, gems, relics and the paths of Ascension. Whatever you have not found yet is shown as a shadow, and its page tells you where to look. You can search by property: type "crit" and only what gives it stays.
+
+For every completed page the Chronicler gives Sparks and a Firmament point.
+
+<img src="images/chronicle.png" alt="The Chronicle of the Tower" width="100%">
+
+<img src="images/h-finale.png" alt="The summit finale" width="100%">
+
+The first win on the hundredth floor is now marked the way it should be: the game's own finale sounds, and the words "Summit of Babylon" rise over the field.
+
+<img src="images/finale.png" alt="Summit of Babylon: the words after a win on floor 100" width="100%">
 
 ## Heroes
 
@@ -509,6 +591,18 @@ You can enter under a vow: the master has twice the health, the reward is half a
 
 <img src="images/gates-inside.png" alt="Fighting Nergal, Master of Thirst" width="100%">
 
+<img src="images/h-events13.png" alt="Five new events" width="100%">
+
+<img src="images/event13-icons.png" alt="Icons of the new events" width="100%">
+
+| Event | What happens |
+|---|---|
+| **Goblin Thief** | A goblin grabs a sack of loot and runs. Catch him within twenty seconds: the sack holds gold and gems |
+| **Mimic Hoard** | Three mimic chests guarded by four elites. Sometimes one of them is a golden mimic with a legendary item |
+| **Rain of Fire** | For half a minute the final boss's burning rocks fall from the sky, and a red circle shows where. While the rain lasts, gold and items drop twice as often |
+| **Wanted Bandit** | The caravan has put a price on an elite's head, and it comes after the hero. Beat it, and one caravan order is done at once |
+| **Smuggled Barrels** | Barrels and crates of gold are hidden nearby. One of them holds gunpowder: after a hit, a red circle lights up under it |
+
 ## The caravan
 
 <img src="images/h-caravan.png" alt="The Caravan" width="100%">
@@ -564,6 +658,10 @@ Before a run you can hire a companion. They walk beside you, fight and mind thei
 For a minute and a half raiders march on the wagon in waves. If it survives, the caravan gives you one item for free.
 
 <img src="images/wagon.png" alt="The caravan wagon" width="100%">
+
+<img src="images/h-order.png" alt="Order an item" width="100%">
+
+On the caravan page you can order an item: pick its kind, its house and the weapon speed. Two runs later a caravan runner brings it at the start of a run. The item is legendary, and its tier depends on how high you have climbed. Its properties roll at random, while the kind, house and speed are the ones you ordered. You pay in gold and Sparks, and every detail costs more.
 
 ## Trials
 

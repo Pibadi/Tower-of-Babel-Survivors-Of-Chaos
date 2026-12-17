@@ -6,6 +6,7 @@ How the mod grew from version to version, and what was fixed along the way. What
 
 | Version | Name | Highlights |
 |---|---|---|
+| [1.3](#13-nightmares-of-babylon) | Nightmares of Babylon | Ascension after level 100, nightmare lords and relics, the Chronicler |
 | [1.2](#12-the-path-of-greed) | The Path of Greed | Broker tabs, a Firmament of eight constellations, the Stargazer |
 | [1.1](#11-the-pact-with-greed) | The Pact with Greed | choice and rerolls for Final Greed, gems from storage, setup window |
 | [1.0](#10-summit-of-babylon) | Summit of Babylon | floors up to the hundredth, eight bosses, 35 skills, hero level up to 200 |
@@ -18,6 +19,14 @@ How the mod grew from version to version, and what was fixed along the way. What
 | [0.3](#03-second-language) | Second language | English, the Depths of the Hearth, the Firmament as one tree |
 | [0.2](#02-legacy-of-babylon) | Legacy of Babylon | the first public version |
 | 0.1 | The Forge | never published |
+
+## 1.3: Nightmares of Babylon
+
+- Ascension: after level 100 the hero picks one of two paths. Ten paths, each with a sky of 24 stars, its own ultimate and its own look in battle.
+- The Herald of Nightmares wakes the beaten lords of the belts and the gates at five levels. Three-phase fights with moves of the game's bosses, and 13 relics as rewards.
+- The Chronicler in the camp: a six-tab Chronicle with search by property and rewards for completed pages.
+- Five new events: the Goblin Thief, the Mimic Hoard, the Rain of Fire, the Wanted Bandit, the Smuggled Barrels.
+- Ordering an item from the caravan, a finale with the game's own sounds on floor 100, and rewards flying to the bag as icons.
 
 ## 1.2: The Path of Greed
 
