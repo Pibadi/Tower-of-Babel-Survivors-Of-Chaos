@@ -2,9 +2,15 @@
 
 # Babel Forge: roadmap
 
-What may come after 1.3. What is already there is on the [main page](README.md) and in the [development history](DEVELOPMENT.md).
+What may come after 1.5. What is already there is on the [main page](README.md) and in the [development history](DEVELOPMENT.md).
 
 This is a plan, not a promise. Things may move between versions, change shape or be dropped if they do not play well. There are no dates.
+
+## After Living Babylon
+
+- **Large waves.** Compare normal and double spawns on the same floor. Keep the hero and danger zones visible among hundreds of enemies.
+- **Three Crowns.** Check all three payouts in live play after a restart and compare clear times across classes.
+- **Companions and interface.** Check arrows when a target disappears in flight and health bars when returning to camp.
 
 ## Next
 

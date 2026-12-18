@@ -6,6 +6,7 @@ How the mod grew from version to version, and what was fixed along the way. What
 
 | Version | Name | Highlights |
 |---|---|---|
+| [1.5](#15-living-babylon) | Living Babylon | new movement, hero styles, legendary moves and Three Crowns |
 | [1.4](#14-the-towers-own-look) | The Tower's Own Look | redrawn bosses, skills and people, living figures, the Tower's answer, honest luck |
 | [1.3](#13-nightmares-of-babylon) | Nightmares of Babylon | Ascension after level 100, nightmare lords and relics, the Chronicler |
 | [1.2](#12-the-path-of-greed) | The Path of Greed | Broker tabs, a Firmament of eight constellations, the Stargazer |
@@ -20,6 +21,19 @@ How the mod grew from version to version, and what was fixed along the way. What
 | [0.3](#03-second-language) | Second language | English, the Depths of the Hearth, the Firmament as one tree |
 | [0.2](#02-legacy-of-babylon) | Legacy of Babylon | the first public version |
 | 0.1 | The Forge | never published |
+
+## 1.5: Living Babylon
+
+<img src="images/h-living.png" alt="Living Babylon" width="100%">
+
+After beating Bashmu on floor 97, do you take 95 Sparks or risk them for 220? You have 55 seconds to beat Marduk with healing at 45%.
+
+- The Stargazer, the archer and 19 bosses move in layers. Arrows take time to land. Bosses telegraph attacks, change phases and fall in defeat.
+- Each of the five classes has two styles. Your patron changes the trigger and a pair of legendary items changes the move.
+- Track runewords in the Chronicle and find the next site on the map. Encounters can lead to a judgement of two seals.
+- Fixed encounter damage, repeat daily claims and profile recovery. Setup checks the new DLL before replacement and keeps a copy of the old one.
+
+[Details and installation](../../releases/tag/v1.5.0)
 
 ## 1.4: The Tower's Own Look
 

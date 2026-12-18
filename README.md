@@ -14,6 +14,8 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 
 <p align="center"><a href="../../releases/latest"><b>Download Babel Forge</b></a> · <a href="#installation">How to install</a> · <a href="DEVELOPMENT.md">Development history</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
+**[Version 1.5 — Living Babylon](#living-babylon)** · [Full release notes](../../releases/tag/v1.5.0)
+
 <img src="images/humbaba.png" alt="Fighting Humbaba, master of the Cloud Bridges" width="100%">
 
 | | Base game | With Babel Forge |
@@ -43,6 +45,8 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 
 ## Contents
 
+- [Living Babylon](#living-babylon) — combat animation, ten styles, legendary moves and Three Crowns
+
 - [The summit](#the-summit): floors up to the hundredth, eight bosses, hero and item levels
 - [Nightmares and Ascension](#nightmares-and-ascension): ten paths after level 100, nightmare lords and relics, the Chronicler
 - [Heroes](#heroes): skills, Hearth techniques, the Firmament, blessings
@@ -53,6 +57,52 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 - [Trials](#trials): twelve laws, relics, modifiers
 - [Comfort](#comfort): minimap, damage meter, advice, windows in the style of the game
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
+
+---
+
+## Living Babylon
+
+<img src="images/h-living.png" alt="Living Babylon" width="100%">
+
+Watch Adad raise his bow and pull the string back. If his target is about to fall, he can switch before releasing the arrow. Gold sparks mark a hit, turquoise sparks mark a piercing shot.
+
+The Stargazer lifts his compass. Each of the 19 mod bosses has a pattern of gestures and signs. Watch the wind-up and phase change, then use the area on the floor to judge where the blow will land. If you lose sight of your hero, enable crowd readability under Comfort.
+
+<img src="images/h-styles.png" alt="Ten fighting styles" width="100%">
+
+In camp, open **F8 → Hero → Firmament**. Each hero has two styles. Pick one and choose a patron constellation. Only stars in that branch count when you enter the floor.
+
+| Stars | What changes |
+|---|---|
+| 3 | The style bonus grows by 5% |
+| 7 | The trigger changes. For example, the Wizard can trigger a pulse on every third hit |
+| 10 | The boost rises from 5% to 15%. A pulse with a base bonus of 60% now adds 69% |
+
+<img src="images/h-legends.png" alt="Legendary moves" width="100%">
+
+Equip two different matching items of the required tier before a run. Your class legend charges a related move. A miss keeps the charge. Open Legendary moves to check your pair and see how many times it triggered.
+
+| Hero | Offensive style | Defensive style |
+|---|---|---|
+| Warrior | Wave reaches 2 m farther | Wave heals 2% |
+| Wizard | Lightning jumps to two more targets | Discharge restores 6 mana |
+| Hunter | First spear hit deals 35% more damage | Take 10% less damage for 3 seconds after a hit |
+| Fighter | Wave deals 30% more damage | Wave heals 1% per target, up to 3% |
+| Skullcrusher | Spear deals 60% more damage below half target health | Take 15% less damage for 3 seconds after a hit |
+
+For runewords, open **Chronicle → Runewords**. Track a recipe, check your runes and the cost of missing ones, then choose or order a base. The smith puts your tracked word first when it fits.
+
+<img src="images/h-crowns.png" alt="Three Crowns" width="100%">
+
+Once normal floor 97 is unlocked, go to **F8 → Tower → Trials**. Queue the challenge in camp or start on the floor. You need 195 seconds left and no other trial active. Each boss gives you 55 seconds.
+
+| Boss | Healing efficiency | Total payout |
+|---|---|---|
+| Humbaba | 75% | 35 Sparks |
+| Bashmu | 60% | 95 Sparks |
+| Marduk | 45% | 220 Sparks |
+
+Close the decision window to bank the pot. Call the next boss to risk it all. Defeat, leaving the floor or running out of fight time costs the unclaimed Sparks. The three payouts do not stack.
 
 ---
 
@@ -752,6 +802,9 @@ After a run the scribe reminds you where to invest: Sparks are piling up, the Fi
 | R | the hero's ultimate |
 | F7 | run speed |
 | F6 | damage meter |
+| F2 | set or clear your beacon |
+| F3 | next unvisited site |
+| F4 | expanded map |
 | F5 | minimap |
 | L | lock the item under the cursor in the bag or stash |
 | K | item highlighting in the bag or stash |
@@ -761,7 +814,7 @@ Keys can be changed in `BepInEx\config\babelforge.cfg`.
 ## Installation
 
 1. Close the game.
-2. Download `BabelForge-1.1.0.zip` from the [releases page](../../releases/latest) and unpack all of it anywhere.
+2. Download `BabelForge-1.5.0.zip` from the [releases page](../../releases/latest) and unpack all of it anywhere.
 3. Double-click `Install.cmd`. A window opens and usually finds the game by itself. Press **Install the mod**.
 4. Press **Start the game**. The first start takes a minute or two: the loader prepares its files and downloads the Unity libraries from the BepInEx site once, so you need to be online.
 5. Press **F8** in the game.
