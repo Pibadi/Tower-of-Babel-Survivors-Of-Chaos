@@ -6,6 +6,7 @@ How the mod grew from version to version, and what was fixed along the way. What
 
 | Version | Name | Highlights |
 |---|---|---|
+| [1.5.7](../../releases/tag/v1.5.7) | Light and Steel | motion, lighting and materials for 74 moves |
 | [1.5.6](../../releases/tag/v1.5.6) | Read the Strike | 19 boss windups and weapon lighting |
 | [1.5.5](../../releases/tag/v1.5.5) | The Living Arsenal | move animation, danger zones, compass and controls |
 | [1.5](#15-living-babylon) | Living Babylon | new movement, hero styles, legendary moves and Three Crowns |
@@ -23,6 +24,14 @@ How the mod grew from version to version, and what was fixed along the way. What
 | [0.3](#03-second-language) | Second language | English, the Depths of the Hearth, the Firmament as one tree |
 | [0.2](#02-legacy-of-babylon) | Legacy of Babylon | the first public version |
 | 0.1 | The Forge | never published |
+
+## 1.5.7 · Light and Steel
+
+All 74 moves across five classes have new lighting and motion. Watch the highlight run along an axe blade, fire ripple down the comet tail and colours shift across the Prism. The ballista kicks back as it fires.
+
+Fifteen weapons and shields have individual turns and reflections. The other 59 moves gain local motion and particles. Trails linger after projectiles pass, traps scatter sparks when triggered, and runes flash with each pulse. Damage, cooldowns and hit areas stay the same.
+
+[Release notes and installation](../../releases/tag/v1.5.7)
 
 ## 1.5.6 · Read the Strike
 

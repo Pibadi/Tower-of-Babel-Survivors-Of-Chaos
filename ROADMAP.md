@@ -8,7 +8,7 @@ This is a plan, not a promise. Things may move between versions, change shape or
 
 ## After Living Babylon
 
-- **Arsenal.** Check how easily players can tell the 74 moves across five classes apart in motion. Start with silhouettes, trails and impact points for similar attacks.
+- **Arsenal.** Animate moving parts through each attack phase, starting with bowstring tension, lever travel and recoil recovery.
 
 - **Large waves.** Compare normal and double spawns on the same floor. Keep the hero and danger zones visible among hundreds of enemies.
 - **Three Crowns.** Check all three payouts in live play after a restart and compare clear times across classes.
