@@ -6,6 +6,7 @@ How the mod grew from version to version, and what was fixed along the way. What
 
 | Version | Name | Highlights |
 |---|---|---|
+| [1.5.6](../../releases/tag/v1.5.6) | Read the Strike | 19 boss windups and weapon lighting |
 | [1.5.5](../../releases/tag/v1.5.5) | The Living Arsenal | move animation, danger zones, compass and controls |
 | [1.5](#15-living-babylon) | Living Babylon | new movement, hero styles, legendary moves and Three Crowns |
 | [1.4](#14-the-towers-own-look) | The Tower's Own Look | redrawn bosses, skills and people, living figures, the Tower's answer, honest luck |
@@ -22,6 +23,14 @@ How the mod grew from version to version, and what was fixed along the way. What
 | [0.3](#03-second-language) | Second language | English, the Depths of the Hearth, the Firmament as one tree |
 | [0.2](#02-legacy-of-babylon) | Legacy of Babylon | the first public version |
 | 0.1 | The Forge | never published |
+
+## 1.5.6 · Read the Strike
+
+Watch the hands, heads, wings and weapons of 19 bosses to read their next move. Gugalanna lowers his horns before charging. Girra raises his hammer to mark ground blasts. Light follows each weapon. Adjust effect visibility under **F8 → Comfort → Calm screen**.
+
+Windups also follow nightmare phases and Mummu's echoes. Sparks dim in crowds. Damage and hit areas stay the same.
+
+[Release notes and installation](../../releases/tag/v1.5.6)
 
 ## 1.5.5 · The Living Arsenal
 
