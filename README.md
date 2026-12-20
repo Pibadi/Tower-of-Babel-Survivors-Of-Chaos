@@ -14,7 +14,9 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 
 <p align="center"><a href="../../releases/latest"><b>Download Babel Forge</b></a> · <a href="#installation">How to install</a> · <a href="DEVELOPMENT.md">Development history</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
-**[Version 1.5 — Living Babylon](#living-babylon)** · [Full release notes](../../releases/tag/v1.5.0)
+**[1.5.5 · The Living Arsenal](../../releases/tag/v1.5.5)**
+
+All 85 legendary moves have new artwork and animation. A red outline shows the danger zone while a dotted ring counts down to impact. Set move visibility and toggle auto-dimming under **F8 → Comfort → Calm screen**.
 
 <img src="images/humbaba.png" alt="Fighting Humbaba, master of the Cloud Bridges" width="100%">
 
@@ -814,7 +816,7 @@ Keys can be changed in `BepInEx\config\babelforge.cfg`.
 ## Installation
 
 1. Close the game.
-2. Download `BabelForge-1.5.0.zip` from the [releases page](../../releases/latest) and unpack all of it anywhere.
+2. Download `BabelForge-1.5.5.zip` from the [releases page](../../releases/latest) and unpack all of it anywhere.
 3. Double-click `Install.cmd`. A window opens and usually finds the game by itself. Press **Install the mod**.
 4. Press **Start the game**. The first start takes a minute or two: the loader prepares its files and downloads the Unity libraries from the BepInEx site once, so you need to be online.
 5. Press **F8** in the game.

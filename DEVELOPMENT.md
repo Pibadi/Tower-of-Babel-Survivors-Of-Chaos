@@ -6,6 +6,7 @@ How the mod grew from version to version, and what was fixed along the way. What
 
 | Version | Name | Highlights |
 |---|---|---|
+| [1.5.5](../../releases/tag/v1.5.5) | The Living Arsenal | move animation, danger zones, compass and controls |
 | [1.5](#15-living-babylon) | Living Babylon | new movement, hero styles, legendary moves and Three Crowns |
 | [1.4](#14-the-towers-own-look) | The Tower's Own Look | redrawn bosses, skills and people, living figures, the Tower's answer, honest luck |
 | [1.3](#13-nightmares-of-babylon) | Nightmares of Babylon | Ascension after level 100, nightmare lords and relics, the Chronicler |
@@ -21,6 +22,14 @@ How the mod grew from version to version, and what was fixed along the way. What
 | [0.3](#03-second-language) | Second language | English, the Depths of the Hearth, the Firmament as one tree |
 | [0.2](#02-legacy-of-babylon) | Legacy of Babylon | the first public version |
 | 0.1 | The Forge | never published |
+
+## 1.5.5 · The Living Arsenal
+
+All 85 legendary moves have new artwork and animation. A red outline shows the danger zone while a dotted ring counts down to impact. Set move visibility and toggle auto-dimming under **F8 → Comfort → Calm screen**.
+
+Adds My build, a compact damage meter and controller navigation. Compass arcs work with enemy dots hidden. Guardians and lords now scale with single-target damage.
+
+[Release notes and installation](../../releases/tag/v1.5.5)
 
 ## 1.5: Living Babylon
 
