@@ -14,9 +14,9 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 
 <p align="center"><a href="../../releases/latest"><b>Download Babel Forge</b></a> · <a href="#installation">How to install</a> · <a href="DEVELOPMENT.md">Development history</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
-**[1.5.8.2 · The Numbers Add Up](../../releases/tag/v1.5.8.2)**
+**[1.5.9 · The Weigher](../../releases/tag/v1.5.9)**
 
-Damage, items and rewards have been checked against the running game, so cards promise exactly what happens in battle.
+A new master in camp shows where your damage comes from and which bag items beat the ones you wear.
 
 74 moves across five classes have their own lighting and motion. Watch the highlight run along an axe blade, fire ripple down the comet tail and colours shift across the Prism. The ballista kicks back as it fires.
 
@@ -54,7 +54,7 @@ Damage, items and rewards have been checked against the running game, so cards p
 - [The summit](#the-summit): floors up to the hundredth, eight bosses, hero and item levels
 - [Nightmares and Ascension](#nightmares-and-ascension): ten paths after level 100, nightmare lords and relics, the Chronicler
 - [Heroes](#heroes): skills, Hearth techniques, the Firmament, blessings
-- [Loot](#loot): fifteen tiers, sets, runes, gems, the forge
+- [Loot](#loot): fifteen tiers, sets, runes, gems, the forge, the Weigher
 - [The run](#the-run): tower cards, evolutions, elemental reactions
 - [What you meet on the floor](#what-you-meet-on-the-floor): places, events, guardians, the Chaos Gates
 - [The caravan](#the-caravan): the merchant, the bazaar, companions, ordering an item
@@ -483,6 +483,20 @@ After floor 21 the Broker has four tabs:
 - **Orders.** Three orders for warped floors: win there, clear one without dying, kill enough monsters. The reward is Greed essences, Sparks, and sometimes a pact seal, which is a free reroll.
 - **Stake.** Put 1 to 3 essences on your next two-boss Arena. The bosses get tougher, but a win pays two, three or four times the essences, and a stake of three adds a legendary gem.
 
+### The Weigher
+
+The **Weigher** stands at the great scales in camp. He shows where your damage comes from: how many times tiers, sets, gems, runewords and trees strengthen your hero. Conditional bonuses count by how often the condition held in your last run.
+
+<img src="images/weigher.png" alt="The Weigher: what each source adds to damage and toughness" width="100%">
+
+On the **What to wear** tab, the scales try on the items in your bag and suggest the best ones for damage and for toughness. Other tabs show what you lose without each worn item and what your hero hit with in the last run.
+
+In camp, a legendary item's card shows the same comparison. For a ring, it covers both slots.
+
+<p align="center"><img src="images/weigher-card-ru.png" alt="A ring's card comparing both slots" width="420"></p>
+
+The game itself recalculates the hero for every comparison, and your equipment does not change. Combat style, moves, reactions and events are not part of the totals.
+
 ## The run
 
 <img src="images/h-cards.png" alt="Tower cards" width="100%">
@@ -818,7 +832,7 @@ Keys can be changed in `BepInEx\config\babelforge.cfg`.
 ## Installation
 
 1. Close the game.
-2. Download `BabelForge-1.5.8.2.zip` from the [releases page](../../releases/latest) and unpack all of it anywhere.
+2. Download `BabelForge-1.5.9.zip` from the [releases page](../../releases/latest) and unpack all of it anywhere.
 3. Double-click `Install.cmd`. A window opens and usually finds the game by itself. Press **Install the mod**.
 4. Press **Start the game**. The first start takes a minute or two: the loader prepares its files and downloads the Unity libraries from the BepInEx site once, so you need to be online.
 5. Press **F8** in the game.

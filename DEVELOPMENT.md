@@ -6,6 +6,7 @@ How the mod grew from version to version, and what was fixed along the way. What
 
 | Version | Name | Highlights |
 |---|---|---|
+| [1.5.9](../../releases/tag/v1.5.9) | The Weigher | where damage comes from, what to wear, comparison on item cards |
 | [1.5.8.2](../../releases/tag/v1.5.8.2) | The Numbers Add Up | damage, item and reward numbers checked against the running game |
 | [1.5.8](../../releases/tag/v1.5.8) | Warped Heights | warped floors on heights 22–100 with their own loot levels |
 | [1.5.7](../../releases/tag/v1.5.7) | Light and Steel | motion, lighting and materials for 74 moves |
@@ -26,6 +27,10 @@ How the mod grew from version to version, and what was fixed along the way. What
 | [0.3](#03-second-language) | Second language | English, the Depths of the Hearth, the Firmament as one tree |
 | [0.2](#02-legacy-of-babylon) | Legacy of Babylon | the first public version |
 | 0.1 | The Forge | never published |
+
+## 1.5.9 · The Weigher
+
+A new master in camp weighs every source of damage, shows what each worn item gives and finds better ones in the bag. Legendary item cards show the change in damage and toughness.
 
 ## 1.5.8.2 · The Numbers Add Up
 
