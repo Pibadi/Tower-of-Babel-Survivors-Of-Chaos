@@ -14,9 +14,11 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 
 <p align="center"><a href="../../releases/latest"><b>Download Babel Forge</b></a> · <a href="#installation">How to install</a> · <a href="DEVELOPMENT.md">Development history</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
-**[1.5.7 · Light and Steel](../../releases/tag/v1.5.7)**
+**[1.5.8.2 · The Numbers Add Up](../../releases/tag/v1.5.8.2)**
 
-All 74 moves across five classes have new lighting and motion. Watch the highlight run along an axe blade, fire ripple down the comet tail and colours shift across the Prism. The ballista kicks back as it fires.
+Damage, items and rewards have been checked against the running game, so cards promise exactly what happens in battle.
+
+74 moves across five classes have their own lighting and motion. Watch the highlight run along an axe blade, fire ripple down the comet tail and colours shift across the Prism. The ballista kicks back as it fires.
 
 <img src="images/humbaba.png" alt="Fighting Humbaba, master of the Cloud Bridges" width="100%">
 
@@ -816,7 +818,7 @@ Keys can be changed in `BepInEx\config\babelforge.cfg`.
 ## Installation
 
 1. Close the game.
-2. Download `BabelForge-1.5.7.zip` from the [releases page](../../releases/latest) and unpack all of it anywhere.
+2. Download `BabelForge-1.5.8.2.zip` from the [releases page](../../releases/latest) and unpack all of it anywhere.
 3. Double-click `Install.cmd`. A window opens and usually finds the game by itself. Press **Install the mod**.
 4. Press **Start the game**. The first start takes a minute or two: the loader prepares its files and downloads the Unity libraries from the BepInEx site once, so you need to be online.
 5. Press **F8** in the game.

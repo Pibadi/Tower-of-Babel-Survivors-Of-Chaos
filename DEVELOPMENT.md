@@ -6,6 +6,8 @@ How the mod grew from version to version, and what was fixed along the way. What
 
 | Version | Name | Highlights |
 |---|---|---|
+| [1.5.8.2](../../releases/tag/v1.5.8.2) | The Numbers Add Up | damage, item and reward numbers checked against the running game |
+| [1.5.8](../../releases/tag/v1.5.8) | Warped Heights | warped floors on heights 22–100 with their own loot levels |
 | [1.5.7](../../releases/tag/v1.5.7) | Light and Steel | motion, lighting and materials for 74 moves |
 | [1.5.6](../../releases/tag/v1.5.6) | Read the Strike | 19 boss windups and weapon lighting |
 | [1.5.5](../../releases/tag/v1.5.5) | The Living Arsenal | move animation, danger zones, compass and controls |
@@ -24,6 +26,14 @@ How the mod grew from version to version, and what was fixed along the way. What
 | [0.3](#03-second-language) | Second language | English, the Depths of the Hearth, the Firmament as one tree |
 | [0.2](#02-legacy-of-babylon) | Legacy of Babylon | the first public version |
 | 0.1 | The Forge | never published |
+
+## 1.5.8.2 · The Numbers Add Up
+
+A fix-only update. Reactions, companions and Echo of the Queen deal exactly the promised damage, and item levels above 60 stay after a run. Kinship of Runes works, larger hordes really are larger, and enemies on warped heights have the right strength. The full list is in the [release notes](../../releases/tag/v1.5.8.2).
+
+## 1.5.8 · Warped Heights
+
+Heights 22–100 can be entered warped, with the game's own effects and entry cost. Update 1.5.8.1 fixed equipment levels there: drops now follow the chosen height.
 
 ## 1.5.7 · Light and Steel
 
