@@ -18,7 +18,7 @@ This is a plan, not a promise. Things may move between versions, change shape or
 
 - **Hero loadouts.** Save your Firmament, Soul Hearth and blessings for different builds and switch between them in the camp with one button.
 - **Broker orders inside the run.** A line with the order next to the floor goals, like the caravan orders, and not only a summary at the end.
-- **Gamepad in every mod window.** The forge, the Firmament, the Broker, the Herald, the Chronicle and the path choice should all work without a mouse.
+- **Gamepad in every mod window.** The forge, the Firmament, the Broker and the Chronicle should work without a mouse the way the choice windows and the Herald do.
 - **Own frames for the path ultimates.** Right now the ten Ascension ultimates borrow other skills, recoloured and joined by the game's effects. Each will get a drawing of its own.
 
 ## Big themes

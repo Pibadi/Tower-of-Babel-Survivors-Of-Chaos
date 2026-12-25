@@ -6,6 +6,7 @@ How the mod grew from version to version, and what was fixed along the way. What
 
 | Version | Name | Highlights |
 |---|---|---|
+| [1.5.10](../../releases/tag/v1.5.10) | Steady Hands | a rare crash, the elevator and the gamepad in choice windows |
 | [1.5.9](../../releases/tag/v1.5.9) | The Weigher | where damage comes from, what to wear, comparison on item cards |
 | [1.5.8.2](../../releases/tag/v1.5.8.2) | The Numbers Add Up | damage, item and reward numbers checked against the running game |
 | [1.5.8](../../releases/tag/v1.5.8) | Warped Heights | warped floors on heights 22–100 with their own loot levels |
@@ -27,6 +28,10 @@ How the mod grew from version to version, and what was fixed along the way. What
 | [0.3](#03-second-language) | Second language | English, the Depths of the Hearth, the Firmament as one tree |
 | [0.2](#02-legacy-of-babylon) | Legacy of Babylon | the first public version |
 | 0.1 | The Forge | never published |
+
+## 1.5.10 · Steady Hands
+
+A fix-only update. A rare crash in the sparks of moves is gone, the elevator starts after you leave a height with the gamepad or arrow keys, and the choice windows work without a mouse. The full list is in the [release notes](../../releases/tag/v1.5.10).
 
 ## 1.5.9 · The Weigher
 

@@ -14,7 +14,7 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 
 <p align="center"><a href="../../releases/latest"><b>Download Babel Forge</b></a> · <a href="#installation">How to install</a> · <a href="DEVELOPMENT.md">Development history</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
-**[1.5.9 · The Weigher](../../releases/tag/v1.5.9)**
+**[1.5.10 · Steady Hands](../../releases/tag/v1.5.10)**
 
 A new master in camp shows where your damage comes from and which bag items beat the ones you wear.
 
@@ -832,7 +832,7 @@ Keys can be changed in `BepInEx\config\babelforge.cfg`.
 ## Installation
 
 1. Close the game.
-2. Download `BabelForge-1.5.9.zip` from the [releases page](../../releases/latest) and unpack all of it anywhere.
+2. Download `BabelForge-1.5.10.zip` from the [releases page](../../releases/latest) and unpack all of it anywhere.
 3. Double-click `Install.cmd`. A window opens and usually finds the game by itself. Press **Install the mod**.
 4. Press **Start the game**. The first start takes a minute or two: the loader prepares its files and downloads the Unity libraries from the BepInEx site once, so you need to be online.
 5. Press **F8** in the game.
