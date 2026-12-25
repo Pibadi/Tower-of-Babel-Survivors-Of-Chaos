@@ -14,7 +14,7 @@ It still plays like the tower you know: same heroes, same crowds, just a lot mor
 
 <p align="center"><a href="../../releases/latest"><b>Download Babel Forge</b></a> · <a href="#installation">How to install</a> · <a href="DEVELOPMENT.md">Development history</a> · <a href="ROADMAP.md">Roadmap</a></p>
 
-**[1.5.10 · Steady Hands](../../releases/tag/v1.5.10)**
+**[1.6.0 · Brotherhood by the Fire](../../releases/tag/v1.6.0)**
 
 A new master in camp shows where your damage comes from and which bag items beat the ones you wear.
 
@@ -43,7 +43,8 @@ A new master in camp shows where your damage comes from and which bag items beat
 | Places on the floor | the game's own | nine more: a forge, a well, a library and others |
 | A rift during a run | none | the Chaos Gates: 5 laws and 5 masters |
 | Gold of a run | little to spend it on | 18 goods, a bazaar and six mercenaries who fight beside you |
-| Runs with a special law | none | 12 trials with 4 circles each, 12 relics, a daily trial |
+| Heroes on a floor | one | two: any other hero as a partner, led by the game or a second player |
+| Runs with a special law | none | 13 trials with 4 circles each, 13 relics, a daily trial |
 | Run rules | floor difficulty | 25 modifiers to choose from, and enemies that answer to your strength |
 | Blessing Altar | 8 tabs | 4 more tabs, 16 blessings |
 
@@ -51,6 +52,7 @@ A new master in camp shows where your damage comes from and which bag items beat
 
 - [Living Babylon](#living-babylon) — combat animation, ten styles, legendary moves and Three Crowns
 
+- [Two by the fire](#two-by-the-fire): a partner, duo moves, brotherhood, a second player
 - [The summit](#the-summit): floors up to the hundredth, eight bosses, hero and item levels
 - [Nightmares and Ascension](#nightmares-and-ascension): ten paths after level 100, nightmare lords and relics, the Chronicler
 - [Heroes](#heroes): skills, Hearth techniques, the Firmament, blessings
@@ -58,11 +60,30 @@ A new master in camp shows where your damage comes from and which bag items beat
 - [The run](#the-run): tower cards, evolutions, elemental reactions
 - [What you meet on the floor](#what-you-meet-on-the-floor): places, events, guardians, the Chaos Gates
 - [The caravan](#the-caravan): the merchant, the bazaar, companions, ordering an item
-- [Trials](#trials): twelve laws, relics, modifiers
+- [Trials](#trials): thirteen laws, relics, modifiers
 - [Comfort](#comfort): minimap, damage meter, advice, windows in the style of the game
 - [Keys](#keys) · [Installation](#installation) · [Removal](#removal) · [Good to know](#good-to-know) · [License](#license)
 
 ---
+
+## Two by the fire
+
+<img src="images/h-pair.png" alt="Two by the fire" width="100%">
+
+Walk up to any of the other heroes by the campfire and take them into the tower. Your partner wears the gear you put on them, fights with the real attacks of their class and their own Soul Hearth tree, and casts the skills you picked during the run.
+
+<img src="images/pair-axe.png" alt="The duo move of the warrior and the wizard" width="100%">
+
+- **Alone or with a friend.** The game leads the partner, or a second player does: hold LB and RB on a gamepad and the hero is theirs.
+- **Ten duo moves**, one for every pair. The warrior throws an axe and the wizard sets it alight in flight. The bar fills faster when you both hit the same enemy.
+- **Places for two.** Pressure plates, a chain and a captive on the floor open only to a pair.
+- **Brotherhood.** Five steps for every pair, each with a stronger duo move and a talk by the fire, fifty talks in all.
+- **A guest by code.** A friend sends you a short code, and their hero sits by your fire with their strength and tree.
+- **Fallen is not gone.** Stand next to your partner for two seconds to lift them. Left alone, they come back later.
+
+<img src="images/pair-talk-ru.png" alt="A talk by the fire" width="100%">
+
+Enemies answer: they have about twice the health, bosses included, and there are 15 % more of them. If your partner is geared much worse than you, their strength is raised to 60 % of yours, so you can bring a fresh hero.
 
 ## Living Babylon
 
@@ -730,9 +751,9 @@ On the caravan page you can order an item: pick its kind, its house and the weap
 
 ## Trials
 
-<img src="images/h-trials.png" alt="Twelve trials" width="100%">
+<img src="images/h-trials.png" alt="Thirteen trials" width="100%">
 
-Twelve runs, and in each of them the tower lives by a law of its own. You pick a trial right in the elevator or Chaos Dungeon window. It shows the law, the modifier, three cards you will hold from the first second and the relic you get for winning.
+Thirteen runs, and in each of them the tower lives by a law of its own. You pick a trial right in the elevator or Chaos Dungeon window. It shows the law, the modifier, three cards you will hold from the first second and the relic you get for winning.
 
 <img src="images/trial-lift.png" alt="Choosing a trial in the elevator window" width="100%">
 
@@ -750,6 +771,7 @@ Twelve runs, and in each of them the tower lives by a law of its own. You pick a
 | **Great Hunt** | While a marked beast roams the tower, everyone else takes half damage |
 | **The Pillar of Salt** | Your power grows while you stand still, but the ground will not let you stand for long |
 | **The Ascent** | You start weak and gain strength with every level |
+| **Tower of Two** | For a pair only. You share one life, every duo move adds 3 % damage, and two lords come out together at the end |
 
 <img src="images/trial-lamp.png" alt="The Fading Lamp in a fight" width="100%">
 
@@ -766,7 +788,7 @@ Your own modifiers, mercenaries and difficulty sliders do not apply to trials: t
 
 </details>
 
-<img src="images/h-relics.png" alt="Twelve relics" width="100%">
+<img src="images/h-relics.png" alt="Thirteen relics" width="100%">
 
 Winning a trial gives you its relic. You can wear it in any run, and it grows with the circles you clear. The Undying Lamp strikes everyone nearby with light. Frozen Sand stops the enemies when you drop below a third of your life. Key to the Gates brings a tier guardian on the third minute.
 
@@ -817,6 +839,7 @@ After a run the scribe reminds you where to invest: Sparks are piling up, the Fi
 | Key | What it does |
 |---|---|
 | F8 | the mod window: forge, sets, runes, stars, settings |
+| G | the duo move of the pair |
 | R | the hero's ultimate |
 | F7 | run speed |
 | F6 | damage meter |
@@ -832,7 +855,7 @@ Keys can be changed in `BepInEx\config\babelforge.cfg`.
 ## Installation
 
 1. Close the game.
-2. Download `BabelForge-1.5.10.zip` from the [releases page](../../releases/latest) and unpack all of it anywhere.
+2. Download `BabelForge-1.6.0.zip` from the [releases page](../../releases/latest) and unpack all of it anywhere.
 3. Double-click `Install.cmd`. A window opens and usually finds the game by itself. Press **Install the mod**.
 4. Press **Start the game**. The first start takes a minute or two: the loader prepares its files and downloads the Unity libraries from the BepInEx site once, so you need to be online.
 5. Press **F8** in the game.

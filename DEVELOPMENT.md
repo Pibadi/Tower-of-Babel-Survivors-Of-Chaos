@@ -6,6 +6,7 @@ How the mod grew from version to version, and what was fixed along the way. What
 
 | Version | Name | Highlights |
 |---|---|---|
+| [1.6.0](../../releases/tag/v1.6.0) | Brotherhood by the Fire | two heroes on a floor, duo moves, a second player, the Tower of Two |
 | [1.5.10](../../releases/tag/v1.5.10) | Steady Hands | a rare crash, the elevator and the gamepad in choice windows |
 | [1.5.9](../../releases/tag/v1.5.9) | The Weigher | where damage comes from, what to wear, comparison on item cards |
 | [1.5.8.2](../../releases/tag/v1.5.8.2) | The Numbers Add Up | damage, item and reward numbers checked against the running game |
@@ -28,6 +29,10 @@ How the mod grew from version to version, and what was fixed along the way. What
 | [0.3](#03-second-language) | Second language | English, the Depths of the Hearth, the Firmament as one tree |
 | [0.2](#02-legacy-of-babylon) | Legacy of Babylon | the first public version |
 | 0.1 | The Forge | never published |
+
+## 1.6.0 · Brotherhood by the Fire
+
+Two heroes in the tower at once. Any of the other four heroes joins you with their own gear, class attacks and Soul Hearth tree, led by the game or by a second player with a gamepad. Ten duo moves, places for two, brotherhood with fifty talks, a guest by code and a thirteenth trial, the Tower of Two.
 
 ## 1.5.10 · Steady Hands
 
